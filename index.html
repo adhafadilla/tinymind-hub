@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="TinyMind Hub" />
+  <meta name="theme-color" content="#0F172A" />
+  <title>TinyMind Studio — iOS Control Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg: #0B1120;
+      --card: #131C31;
+      --border: #23304C;
+      --fg: #F8FAFC;
+      --muted: #94A3B8;
+      --primary: #38D3B8;
+      --primary-fg: #0B1120;
+      --accent: #FF8A4C;
+      --success: #34D399;
+      --warning: #FBBF24;
+      --error: #F87171;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #F1F5F9;
+        --card: #FFFFFF;
+        --border: #E2E8F0;
+        --fg: #0F172A;
+        --muted: #64748B;
+        --primary: #0D9488;
+        --primary-fg: #FFFFFF;
+        --accent: #EA580C;
+        --success: #059669;
+        --warning: #D97706;
+        --error: #DC2626;
+      }
+    }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+    }
+    .card { background: var(--card); border: 1px solid var(--border); }
+    .subcard { background: var(--bg); border: 1px solid var(--border); }
+    .ios-nav {
+      background: color-mix(in srgb, var(--card) 92%, transparent);
+      border-top: 1px solid var(--border);
+      padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .ios-header {
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      border-bottom: 1px solid var(--border);
+      padding-top: calc(14px + env(safe-area-inset-top, 0px));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes pulseDot { 0%,100% { opacity:1; transform:scale(1);} 50% { opacity:.4; transform:scale(.82);} }
+    .pulse-dot { animation: pulseDot 1.8s ease-in-out infinite; }
+  </style>
+</head>
+<body class="antialiased m-0 p-0">
+
+  <!-- Sticky iOS Header -->
+  <header class="ios-header sticky top-0 z-30 px-4 pb-3">
+    <div class="max-w-2xl mx-auto flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-2xl flex items-center justify-center font-extrabold text-sm shrink-0 shadow" style="background:var(--primary);color:var(--primary-fg)">
+          TM
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5">
+            <h1 class="text-sm font-bold truncate">TinyMind Studio</h1>
+            <span id="hdr-handle" class="text-xs px-1.5 py-0.5 rounded-full card font-medium" style="color:var(--muted)">@TinyMindHQ</span>
+          </div>
+          <p id="hdr-updated" class="text-xs truncate" style="color:var(--muted)">Memuat data live...</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button onclick="refreshAll()" id="btn-refresh" title="Perbarui data" class="w-8 h-8 rounded-full card flex items-center justify-center text-sm active:scale-90 transition">↻</button>
+        <button onclick="openTab('youtube')" class="flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1.5 rounded-full card active:scale-95 transition">
+          <span id="yt-dot" class="w-2 h-2 rounded-full" style="background:var(--warning)"></span>
+          <span id="yt-pill-text">YouTube</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-2xl mx-auto px-4 pt-4 space-y-4">
+
+    <!-- ==================== TAB 1: BERANDA ==================== -->
+    <section id="tab-home" class="space-y-4">
+      <div id="live-banner" class="rounded-2xl card p-4 space-y-3"></div>
+
+      <!-- Monetization YPP Card -->
+      <div class="rounded-2xl card p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 class="text-sm font-bold">Target Monetisasi YPP (AS)</h2>
+            <p class="text-xs" style="color:var(--muted)">Batas naik 2× mulai 1 Feb 2027 • 4 Shorts + 1 Long-Form/mgg</p>
+          </div>
+          <button onclick="openTab('youtube')" class="text-xs font-semibold shrink-0" style="color:var(--primary)">Sync YT →</button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2.5">
+          <div class="rounded-xl subcard p-3 text-center">
+            <div class="text-xs" style="color:var(--muted)">Subscribers</div>
+            <div id="stat-subs" class="text-lg font-bold tabular-nums mt-0.5">0</div>
+            <div class="text-xs" style="color:var(--muted)">/ 1.000</div>
+          </div>
+          <div class="rounded-xl subcard p-3 text-center">
+            <div class="text-xs" style="color:var(--muted)">Watch Hours</div>
+            <div id="stat-hours" class="text-lg font-bold tabular-nums mt-0.5">0</div>
+            <div class="text-xs" style="color:var(--muted)">/ 4.000 jam</div>
+          </div>
+          <div class="rounded-xl subcard p-3 text-center">
+            <div class="text-xs" style="color:var(--muted)">Total Views</div>
+            <div id="stat-views" class="text-lg font-bold tabular-nums mt-0.5">0</div>
+            <div class="text-xs" style="color:var(--muted)">Channel</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs mb-1">
+            <span style="color:var(--muted)">Target Mingguan (5 Video: 4 Shorts + 1 Long-Form)</span>
+            <span id="weekly-progress-txt" class="font-semibold tabular-nums">2 / 5 Siap</span>
+          </div>
+          <div class="w-full h-2 rounded-full subcard overflow-hidden">
+            <div id="weekly-progress-bar" class="h-full rounded-full" style="width:40%;background:var(--success)"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1-Tap iOS Actions -->
+      <div class="grid grid-cols-2 gap-3">
+        <a href="https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG" target="_blank" rel="noopener"
+           class="rounded-2xl card p-3.5 flex flex-col gap-1.5 active:scale-95 transition">
+          <div class="flex items-center justify-between">
+            <span class="text-base">📁</span>
+            <span class="text-xs font-semibold" style="color:var(--primary)">Buka ↗</span>
+          </div>
+          <div class="text-sm font-bold">Google Drive</div>
+          <div class="text-xs" style="color:var(--muted)">Review video & cover siap upload</div>
+        </a>
+        <a href="https://github.com/adhafadilla/tinymind-youtube-studio" target="_blank" rel="noopener"
+           class="rounded-2xl card p-3.5 flex flex-col gap-1.5 active:scale-95 transition">
+          <div class="flex items-center justify-between">
+            <span class="text-base">💻</span>
+            <span class="text-xs font-semibold" style="color:var(--primary)">Buka ↗</span>
+          </div>
+          <div class="text-sm font-bold">GitHub Private</div>
+          <div class="text-xs" style="color:var(--muted)">Kode 3D Engine v3 & pipeline</div>
+        </a>
+        <a href="https://studio.youtube.com" target="_blank" rel="noopener"
+           class="rounded-2xl card p-3.5 flex flex-col gap-1.5 active:scale-95 transition">
+          <div class="flex items-center justify-between">
+            <span class="text-base">🎬</span>
+            <span class="text-xs font-semibold" style="color:var(--primary)">Buka ↗</span>
+          </div>
+          <div class="text-sm font-bold">YouTube Studio</div>
+          <div class="text-xs" style="color:var(--muted)">Upload manual & analitik AS</div>
+        </a>
+        <button onclick="openTab('queue')" class="text-left rounded-2xl card p-3.5 flex flex-col gap-1.5 active:scale-95 transition">
+          <div class="flex items-center justify-between">
+            <span class="text-base">✅</span>
+            <span id="review-badge" class="text-xs font-semibold px-2 py-0.5 rounded-full" style="background:rgba(52,211,153,.18);color:var(--success)">2 Siap</span>
+          </div>
+          <div class="text-sm font-bold">Antrian Review</div>
+          <div class="text-xs" style="color:var(--muted)">Copy judul, deskripsi & tags cepat</div>
+        </button>
+      </div>
+
+      <div class="rounded-2xl card p-3.5 flex items-start gap-3">
+        <span class="text-lg shrink-0">📱</span>
+        <div class="text-xs leading-relaxed" style="color:var(--muted)">
+          <strong style="color:var(--fg)">Auto-Update Aktif:</strong> Halaman ini otomatis menarik data terbaru dari <code class="font-mono">status.json</code> setiap 60 detik (atau ketuk <strong>↻</strong>). Tambahkan ke layar utama iPhone via Safari → <strong>Share (⬆️)</strong> → <strong>Add to Home Screen</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: AGEN AI ==================== -->
+    <section id="tab-agents" class="hidden space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="text-base font-bold">5 Agen AI Spesialis</h2>
+          <p class="text-xs" style="color:var(--muted)">Estafet 1-jalur hemat kredit • 7 hari aktif tanpa libur</p>
+        </div>
+        <span class="text-xs font-semibold px-2.5 py-1 rounded-full" style="background:rgba(52,211,153,.15);color:var(--success)">Auto-Sync</span>
+      </div>
+      <div id="agents-list" class="space-y-2.5"></div>
+    </section>
+
+    <!-- ==================== TAB 3: ANTRIAN REVIEW ==================== -->
+    <section id="tab-queue" class="hidden space-y-4">
+      <div>
+        <h2 class="text-base font-bold">Antrian Review & Upload</h2>
+        <p class="text-xs" style="color:var(--muted)">Tidak ada auto-upload YouTube sebelum Anda review di Google Drive</p>
+      </div>
+      <div id="episodes-list" class="space-y-3"></div>
+    </section>
+
+    <!-- ==================== TAB 4: YOUTUBE ==================== -->
+    <section id="tab-youtube" class="hidden space-y-4">
+      <div class="rounded-2xl card p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 class="text-base font-bold">Koneksi Akun YouTube</h2>
+            <p class="text-xs" style="color:var(--muted)">Tarik data real-time langsung via YouTube Data API v3</p>
+          </div>
+          <span id="yt-conn-badge" class="text-xs font-semibold px-2.5 py-1 rounded-full" style="background:rgba(251,191,36,.15);color:var(--warning)">Belum Terhubung</span>
+        </div>
+
+        <div class="space-y-2.5 pt-1">
+          <div>
+            <label class="block text-xs font-semibold mb-1">Handle Channel / Channel ID</label>
+            <input id="yt-handle" type="text" value="@TinyMindHQ" placeholder="@TinyMindHQ atau UCxxxxxxxx"
+                   class="w-full rounded-xl subcard px-3.5 py-2.5 text-sm focus:outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold mb-1">YouTube Data API v3 Key (Read-Only)</label>
+            <input id="yt-apikey" type="password" placeholder="Tempel AIzaSy... di sini (tersimpan lokal di iPhone Anda)"
+                   class="w-full rounded-xl subcard px-3.5 py-2.5 text-sm focus:outline-none" />
+            <p class="text-xs mt-1" style="color:var(--muted)">🔒 Disimpan hanya di browser perangkat Anda (localStorage), tidak pernah dikirim ke server lain.</p>
+          </div>
+          <div class="flex gap-2 pt-1">
+            <button onclick="connectYouTube(false)" id="btn-sync-yt" class="flex-1 rounded-xl font-semibold text-sm py-2.5 px-4 active:scale-95 transition" style="background:var(--primary);color:var(--primary-fg)">
+              Hubungkan & Sinkronkan
+            </button>
+            <button onclick="disconnectYouTube()" class="rounded-xl subcard text-xs font-semibold px-3.5 py-2.5 active:scale-95 transition">
+              Reset
+            </button>
+          </div>
+          <div id="yt-status-msg" class="text-xs hidden rounded-xl p-2.5 border"></div>
+        </div>
+      </div>
+
+      <div class="rounded-2xl card p-4 space-y-3">
+        <div>
+          <h3 class="text-sm font-bold">Catat Jam Tayang (YouTube Studio)</h3>
+          <p class="text-xs" style="color:var(--muted)">Masukkan angka Watch Hours dari menu Earn di aplikasi YouTube Studio iOS.</p>
+        </div>
+        <div class="flex gap-2">
+          <input id="manual-hours" type="number" min="0" step="1" placeholder="Contoh: 120" class="flex-1 rounded-xl subcard px-3.5 py-2 text-sm focus:outline-none" />
+          <button onclick="saveManualHours()" class="rounded-xl font-semibold text-xs px-4 py-2 active:scale-95 transition" style="background:var(--accent);color:#fff">Simpan</button>
+        </div>
+      </div>
+
+      <div id="yt-live-card" class="hidden rounded-2xl card p-4 space-y-3">
+        <div class="flex items-center gap-3">
+          <img id="yt-avatar" src="" alt="Avatar" class="w-12 h-12 rounded-full border object-cover" style="border-color:var(--border)" />
+          <div class="min-w-0">
+            <div id="yt-title" class="text-sm font-bold truncate">TinyMind</div>
+            <div id="yt-custom-url" class="text-xs truncate" style="color:var(--muted)">@TinyMindHQ</div>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2 text-center">
+          <div class="rounded-xl subcard p-2.5"><div class="text-xs" style="color:var(--muted)">Subs</div><div id="yt-live-subs" class="text-sm font-bold tabular-nums">0</div></div>
+          <div class="rounded-xl subcard p-2.5"><div class="text-xs" style="color:var(--muted)">Views</div><div id="yt-live-views" class="text-sm font-bold tabular-nums">0</div></div>
+          <div class="rounded-xl subcard p-2.5"><div class="text-xs" style="color:var(--muted)">Video</div><div id="yt-live-videos" class="text-sm font-bold tabular-nums">0</div></div>
+        </div>
+        <div id="yt-recent-videos" class="space-y-2 pt-1"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Episode Detail Modal -->
+  <div id="ep-modal" class="fixed inset-0 z-50 hidden bg-black/65 flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="if(event.target===this) closeModal()">
+    <div class="w-full max-w-lg rounded-t-3xl sm:rounded-3xl card p-5 space-y-4 max-h-[85vh] overflow-y-auto">
+      <div class="w-10 h-1 rounded-full mx-auto sm:hidden" style="background:var(--border)"></div>
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span id="m-badge" class="text-xs font-semibold px-2.5 py-0.5 rounded-full"></span>
+          <h3 id="m-title" class="text-base font-bold mt-1.5"></h3>
+          <p id="m-sub" class="text-xs mt-0.5" style="color:var(--muted)"></p>
+        </div>
+        <button onclick="closeModal()" class="w-8 h-8 rounded-full subcard flex items-center justify-center text-xs font-bold shrink-0">✕</button>
+      </div>
+      <div class="space-y-2.5 text-xs">
+        <div class="rounded-xl subcard p-3 space-y-1">
+          <div class="flex items-center justify-between"><span class="font-semibold" style="color:var(--muted)">Judul YouTube (US)</span><button onclick="copyField('m-yt-title')" class="font-semibold" style="color:var(--primary)">Salin</button></div>
+          <div id="m-yt-title" class="font-medium select-all"></div>
+        </div>
+        <div class="rounded-xl subcard p-3 space-y-1">
+          <div class="flex items-center justify-between"><span class="font-semibold" style="color:var(--muted)">Deskripsi & Sumber DOI</span><button onclick="copyField('m-yt-desc')" class="font-semibold" style="color:var(--primary)">Salin</button></div>
+          <div id="m-yt-desc" class="whitespace-pre-line select-all max-h-36 overflow-y-auto" style="color:var(--muted)"></div>
+        </div>
+        <div class="rounded-xl subcard p-3 space-y-1">
+          <div class="flex items-center justify-between"><span class="font-semibold" style="color:var(--muted)">Tags SEO</span><button onclick="copyField('m-yt-tags')" class="font-semibold" style="color:var(--primary)">Salin</button></div>
+          <div id="m-yt-tags" class="select-all" style="color:var(--muted)"></div>
+        </div>
+      </div>
+      <div class="flex gap-2 pt-1">
+        <a id="m-drive-link" href="#" target="_blank" rel="noopener" class="flex-1 text-center rounded-xl font-semibold text-sm py-2.5 px-4 active:scale-95 transition" style="background:var(--primary);color:var(--primary-fg)">Buka di Google Drive ↗</a>
+        <button id="m-toggle-done" onclick="toggleEpisodeUploaded()" class="rounded-xl subcard font-semibold text-xs px-3.5 py-2.5 active:scale-95 transition">Tandai Terupload</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2 rounded-full text-xs font-semibold shadow-lg" style="background:var(--fg);color:var(--bg)">Tersalin!</div>
+
+  <!-- Sticky iOS Bottom Tab Bar -->
+  <nav class="ios-nav fixed bottom-0 inset-x-0 z-40 px-2 pt-2">
+    <div class="max-w-2xl mx-auto grid grid-cols-4 gap-1">
+      <button onclick="openTab('home')" id="nav-home" class="flex flex-col items-center gap-0.5 py-1 rounded-xl" style="color:var(--primary)"><span class="text-lg leading-none">🏠</span><span class="text-xs font-semibold">Beranda</span></button>
+      <button onclick="openTab('agents')" id="nav-agents" class="flex flex-col items-center gap-0.5 py-1 rounded-xl" style="color:var(--muted)"><span class="text-lg leading-none">🤖</span><span class="text-xs font-medium">Agen AI</span></button>
+      <button onclick="openTab('queue')" id="nav-queue" class="flex flex-col items-center gap-0.5 py-1 rounded-xl" style="color:var(--muted)"><span class="text-lg leading-none">🎬</span><span class="text-xs font-medium">Antrian</span></button>
+      <button onclick="openTab('youtube')" id="nav-youtube" class="flex flex-col items-center gap-0.5 py-1 rounded-xl" style="color:var(--muted)"><span class="text-lg leading-none">📺</span><span class="text-xs font-medium">YouTube</span></button>
+    </div>
+  </nav>
+
+  <script>
+    let LIVE_DATA = null;
+    let activeModalEpId = null;
+    let uploadedSet = new Set(JSON.parse(localStorage.getItem('tm_uploaded_eps') || '[]'));
+
+    function badgeStyle(type) {
+      if (type === 'success') return 'background:rgba(52,211,153,.16);color:var(--success)';
+      if (type === 'active') return 'background:rgba(56,211,184,.18);color:var(--primary)';
+      if (type === 'warning') return 'background:rgba(251,191,36,.16);color:var(--warning)';
+      return 'background:var(--bg);border:1px solid var(--border);color:var(--muted)';
+    }
+
+    async function loadStudioStatus(manual = false) {
+      try {
+        const res = await fetch(`./status.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        LIVE_DATA = await res.json();
+        renderStudioUI();
+        if (manual) showToast('Data studio diperbarui!');
+      } catch (e) {
+        document.getElementById('hdr-updated').textContent = 'Offline / gagal memuat status.json';
+      }
+    }
+
+    function renderStudioUI() {
+      if (!LIVE_DATA) return;
+      const d = LIVE_DATA;
+      document.getElementById('hdr-handle').textContent = d.channel_handle || '@TinyMindHQ';
+      const ts = d.updated_at ? new Date(d.updated_at).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' }) : '';
+      document.getElementById('hdr-updated').textContent = `Auto-update • Sync ${ts}`;
+
+      const b = d.active_banner;
+      document.getElementById('live-banner').innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full pulse-dot" style="background:var(--primary)"></span>
+            <span class="text-xs font-semibold uppercase tracking-wide" style="color:var(--primary)">${b.status}</span>
+          </div>
+          <span class="text-xs font-mono" style="color:var(--muted)">Estafet 1-Jalur</span>
+        </div>
+        <div>
+          <h2 class="text-base font-bold">${b.title}</h2>
+          <p class="text-xs mt-0.5" style="color:var(--muted)">${b.subtitle}</p>
+        </div>
+        <div class="space-y-1.5">
+          <div class="flex justify-between text-xs">
+            <span style="color:var(--muted)">${b.progress_label}</span>
+            <span class="font-semibold tabular-nums">${b.progress_pct}%</span>
+          </div>
+          <div class="w-full h-2 rounded-full subcard overflow-hidden">
+            <div class="h-full rounded-full transition-all duration-500" style="width:${b.progress_pct}%;background:var(--primary)"></div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('agents-list').innerHTML = (d.agents || []).map(a => `
+        <div class="rounded-2xl card p-3.5 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="text-lg shrink-0">${a.icon}</span>
+              <div class="min-w-0">
+                <div class="text-sm font-bold truncate">${a.id} · ${a.name}</div>
+                <div class="text-xs" style="color:var(--muted)">Kredit AI: ${a.credit}</div>
+              </div>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full shrink-0" style="${badgeStyle(a.status_type)}">${a.status}</span>
+          </div>
+          <p class="text-xs leading-relaxed" style="color:var(--muted)">${a.task}</p>
+        </div>
+      `).join('');
+
+      let readyCount = 0;
+      document.getElementById('episodes-list').innerHTML = (d.episodes || []).map(ep => {
+        const isUp = uploadedSet.has(ep.id);
+        if (ep.status_type === 'success' || isUp) readyCount++;
+        const stText = isUp ? 'SUDAH DIUPLOAD ✓' : ep.status;
+        const stType = isUp ? 'success' : ep.status_type;
+        return `
+          <div onclick="openEpModal('${ep.id}')" class="rounded-2xl card p-4 space-y-2 cursor-pointer active:scale-[0.99] transition">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-bold" style="color:var(--primary)">${ep.code} • ${ep.format}</span>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full" style="${badgeStyle(stType)}">${stText}</span>
+            </div>
+            <div class="text-sm font-bold leading-snug">${ep.yt_title}</div>
+            <div class="text-xs" style="color:var(--muted)">${ep.spec}</div>
+            <div class="text-xs font-semibold pt-0.5" style="color:var(--primary)">Ketuk untuk copy metadata & buka Drive →</div>
+          </div>
+        `;
+      }).join('');
+
+      const goal = d.weekly_target?.goal_count || 5;
+      document.getElementById('review-badge').textContent = `${readyCount} Siap`;
+      document.getElementById('weekly-progress-txt').textContent = `${readyCount} / ${goal} Siap`;
+      document.getElementById('weekly-progress-bar').style.width = `${Math.min(100, Math.round((readyCount / goal) * 100))}%`;
+    }
+
+    function openEpModal(id) {
+      if (!LIVE_DATA) return;
+      const ep = LIVE_DATA.episodes.find(e => e.id === id);
+      if (!ep) return;
+      activeModalEpId = id;
+      const isUp = uploadedSet.has(id);
+      const b = document.getElementById('m-badge');
+      b.textContent = isUp ? 'SUDAH DIUPLOAD ✓' : ep.status;
+      b.setAttribute('style', badgeStyle(isUp ? 'success' : ep.status_type));
+      document.getElementById('m-title').textContent = `${ep.code} — ${ep.format}`;
+      document.getElementById('m-sub').textContent = ep.spec;
+      document.getElementById('m-yt-title').textContent = ep.yt_title;
+      document.getElementById('m-yt-desc').textContent = ep.yt_desc;
+      document.getElementById('m-yt-tags').textContent = ep.yt_tags;
+      document.getElementById('m-drive-link').href = ep.drive_url;
+      document.getElementById('m-toggle-done').textContent = isUp ? 'Batal Tandai' : 'Tandai Terupload';
+      document.getElementById('ep-modal').classList.remove('hidden');
+    }
+    function closeModal() { document.getElementById('ep-modal').classList.add('hidden'); }
+    function toggleEpisodeUploaded() {
+      if (!activeModalEpId) return;
+      if (uploadedSet.has(activeModalEpId)) uploadedSet.delete(activeModalEpId);
+      else uploadedSet.add(activeModalEpId);
+      localStorage.setItem('tm_uploaded_eps', JSON.stringify([...uploadedSet]));
+      renderStudioUI();
+      openEpModal(activeModalEpId);
+      showToast('Status episode disimpan!');
+    }
+    function copyField(id) {
+      const txt = document.getElementById(id).textContent;
+      navigator.clipboard?.writeText(txt).then(() => showToast('Tersalin ke clipboard!')).catch(() => showToast('Pilih & salin manual'));
+    }
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(window._tt);
+      window._tt = setTimeout(() => t.classList.add('hidden'), 2000);
+    }
+    function openTab(name) {
+      ['home', 'agents', 'queue', 'youtube'].forEach(t => {
+        document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== name);
+        document.getElementById(`nav-${t}`).style.color = t === name ? 'var(--primary)' : 'var(--muted)';
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function fmtNum(n) {
+      const num = Number(n || 0);
+      if (num >= 1e6) return (num / 1e6).toFixed(1) + 'M';
+      if (num >= 1e3) return (num / 1e3).toFixed(1) + 'K';
+      return num.toLocaleString('id-ID');
+    }
+    function setYtMsg(text, ok) {
+      const el = document.getElementById('yt-status-msg');
+      el.textContent = text;
+      el.classList.remove('hidden');
+      el.style.borderColor = ok ? 'var(--success)' : 'var(--error)';
+      el.style.color = ok ? 'var(--success)' : 'var(--error)';
+      el.style.background = ok ? 'rgba(52,211,153,.10)' : 'rgba(248,113,113,.10)';
+    }
+
+    async function connectYouTube(silent = false) {
+      const handleRaw = document.getElementById('yt-handle').value.trim();
+      const apiKey = document.getElementById('yt-apikey').value.trim();
+      if (!handleRaw || !apiKey) {
+        if (!silent) setYtMsg('Isi Handle (@TinyMindHQ) dan YouTube API Key terlebih dahulu.', false);
+        return;
+      }
+      const btn = document.getElementById('btn-sync-yt');
+      btn.textContent = 'Menyinkronkan...';
+      btn.disabled = true;
+      try {
+        const param = handleRaw.startsWith('UC')
+          ? `id=${encodeURIComponent(handleRaw)}`
+          : `forHandle=${encodeURIComponent(handleRaw.replace(/^@/, ''))}`;
+        const res = await fetch(`https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,contentDetails&${param}&key=${encodeURIComponent(apiKey)}`);
+        const data = await res.json();
+        if (!res.ok || !data.items || !data.items.length) {
+          throw new Error(data.error?.message || `Channel "${handleRaw}" belum ditemukan di YouTube.`);
+        }
+        const ch = data.items[0];
+        localStorage.setItem('tm_yt_handle', handleRaw);
+        localStorage.setItem('tm_yt_apikey', apiKey);
+        const subs = Number(ch.statistics.subscriberCount || 0);
+        const views = Number(ch.statistics.viewCount || 0);
+        const vids = Number(ch.statistics.videoCount || 0);
+        document.getElementById('stat-subs').textContent = fmtNum(subs);
+        document.getElementById('stat-views').textContent = fmtNum(views);
+        document.getElementById('yt-live-subs').textContent = fmtNum(subs);
+        document.getElementById('yt-live-views').textContent = fmtNum(views);
+        document.getElementById('yt-live-videos').textContent = fmtNum(vids);
+        document.getElementById('yt-title').textContent = ch.snippet.title;
+        document.getElementById('yt-custom-url').textContent = ch.snippet.customUrl || handleRaw;
+        document.getElementById('yt-avatar').src = ch.snippet.thumbnails?.default?.url || '';
+        document.getElementById('yt-live-card').classList.remove('hidden');
+        document.getElementById('yt-dot').style.background = 'var(--success)';
+        document.getElementById('yt-pill-text').textContent = fmtNum(subs) + ' Subs';
+        const b = document.getElementById('yt-conn-badge');
+        b.textContent = 'Terhubung ✓';
+        b.setAttribute('style', badgeStyle('success'));
+
+        const uploadsId = ch.contentDetails?.relatedPlaylists?.uploads;
+        if (uploadsId) {
+          const pRes = await fetch(`https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=5&playlistId=${encodeURIComponent(uploadsId)}&key=${encodeURIComponent(apiKey)}`);
+          const pData = await pRes.json();
+          const rv = document.getElementById('yt-recent-videos');
+          if (pData.items && pData.items.length) {
+            rv.innerHTML = `<div class="text-xs font-semibold pt-1" style="color:var(--muted)">Video Terbaru</div>` + pData.items.map(it => `
+              <a href="https://youtu.be/${it.snippet.resourceId.videoId}" target="_blank" rel="noopener" class="flex items-center gap-2.5 rounded-xl subcard p-2">
+                <img src="${it.snippet.thumbnails?.default?.url || ''}" class="w-14 h-10 rounded-lg object-cover shrink-0" />
+                <div class="min-w-0">
+                  <div class="text-xs font-semibold truncate">${it.snippet.title}</div>
+                  <div class="text-xs" style="color:var(--muted)">${new Date(it.snippet.publishedAt).toLocaleDateString('id-ID')}</div>
+                </div>
+              </a>
+            `).join('');
+          }
+        }
+        if (!silent) setYtMsg(`Berhasil terhubung ke "${ch.snippet.title}"!`, true);
+      } catch (err) {
+        if (!silent) setYtMsg('Gagal: ' + err.message, false);
+      } finally {
+        btn.textContent = 'Hubungkan & Sinkronkan';
+        btn.disabled = false;
+      }
+    }
+
+    function disconnectYouTube() {
+      localStorage.removeItem('tm_yt_handle');
+      localStorage.removeItem('tm_yt_apikey');
+      document.getElementById('yt-apikey').value = '';
+      document.getElementById('yt-live-card').classList.add('hidden');
+      document.getElementById('yt-dot').style.background = 'var(--warning)';
+      document.getElementById('yt-pill-text').textContent = 'YouTube';
+      const b = document.getElementById('yt-conn-badge');
+      b.textContent = 'Belum Terhubung';
+      b.setAttribute('style', badgeStyle('warning'));
+      showToast('Koneksi YouTube direset');
+    }
+
+    function saveManualHours() {
+      const val = Math.max(0, Number(document.getElementById('manual-hours').value || 0));
+      localStorage.setItem('tm_manual_hours', String(val));
+      document.getElementById('stat-hours').textContent = fmtNum(val);
+      showToast(`Jam tayang: ${val} jam`);
+    }
+
+    function refreshAll() {
+      loadStudioStatus(true);
+      if (localStorage.getItem('tm_yt_apikey')) connectYouTube(true);
+    }
+
+    // Boot + Auto-Update every 60 seconds!
+    loadStudioStatus(false);
+    setInterval(() => loadStudioStatus(false), 60000);
+    const savedHours = localStorage.getItem('tm_manual_hours');
+    if (savedHours) {
+      document.getElementById('stat-hours').textContent = fmtNum(savedHours);
+      document.getElementById('manual-hours').value = savedHours;
+    }
+    const sh = localStorage.getItem('tm_yt_handle');
+    const sk = localStorage.getItem('tm_yt_apikey');
+    if (sh) document.getElementById('yt-handle').value = sh;
+    if (sk) {
+      document.getElementById('yt-apikey').value = sk;
+      connectYouTube(true);
+    }
+  </script>
+</body>
+</html>

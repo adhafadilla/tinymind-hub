@@ -1,0 +1,114 @@
+{
+  "updated_at": "2026-12-26T15:56:00Z",
+  "channel_handle": "@TinyMindHQ",
+  "mode_label": "Mode Hemat Kredit • 7 Hari Aktif",
+  "active_banner": {
+    "status": "Sedang Berjalan (Lokal CPU • 0 Kredit)",
+    "status_type": "active",
+    "title": "Long-Form #01 (8–9 mnt, 16:9) — Audio & 3D Pipeline",
+    "subtitle": "5 Sneaky Brain Traps That Secretly Control Your Day • Kejar 4.000 Watch Hours",
+    "progress_label": "Sintesis VO 7 Bab & Mastering -14 LUFS sedang berjalan",
+    "progress_pct": 35
+  },
+  "weekly_target": {
+    "ready_count": 2,
+    "goal_count": 5
+  },
+  "agents": [
+    {
+      "id": "AG-1",
+      "name": "US Market & Trend Analyst",
+      "icon": "📊",
+      "status": "Selesai ✓",
+      "status_type": "success",
+      "credit": "Sangat Rendah",
+      "task": "Style Bible Living 3D v3 (dari ref1.MOV), guardrail anti-strike YouTube, & strategi Long-Form 8–10 mnt."
+    },
+    {
+      "id": "AG-2",
+      "name": "Script & Science Writer",
+      "icon": "✍️",
+      "status": "Selesai ✓",
+      "status_type": "success",
+      "credit": "Rendah",
+      "task": "Naskah 7 bab Long-Form #01 (5 Brain Traps) + 6 jurnal DOI peer-reviewed selesai ditulis."
+    },
+    {
+      "id": "AG-3",
+      "name": "3D Scene Designer",
+      "icon": "🎨",
+      "status": "Selesai ✓",
+      "status_type": "success",
+      "credit": "Sedang",
+      "task": "EP01 & EP02 Living 3D v3 selesai; scene 16:9 Living 3D untuk Long-Form #01 sudah siap."
+    },
+    {
+      "id": "AG-4",
+      "name": "Audio & Render Operator",
+      "icon": "⚡",
+      "status": "Aktif (Lokal CPU)",
+      "status_type": "active",
+      "credit": "0 Kredit AI",
+      "task": "Memproses audio 8–9 menit (-14 LUFS) & siap render 14 klip 16:9 Living 3D untuk Long-Form #01."
+    },
+    {
+      "id": "AG-5",
+      "name": "QA & Delivery Officer",
+      "icon": "🛡️",
+      "status": "Siaga",
+      "status_type": "info",
+      "credit": "Sangat Rendah",
+      "task": "EP01 & EP02 Living 3D v3 sudah lulus QA, diunggah ke Google Drive, dan di-backup ke GitHub."
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep01_v3",
+      "code": "EP01 Living 3D v3",
+      "format": "Shorts (46,9 dtk)",
+      "status": "SIAP REVIEW ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1K9CSXgtPqXcIe-rDYtM4s5UjvpjARpAg",
+      "yt_title": "Why Do Your Best Ideas Always Hit in the Shower? 🧠🚿 #shorts",
+      "yt_desc": "Ever stare at a problem for hours and get totally stuck—only for the answer to hit you in the shower? Psychologists call this the Incubation Effect (Default Mode Network).\n\nSource: Irving et al. (2022), Psychology of Aesthetics, Creativity, and the Arts. DOI: 10.1037/aca0000516\n\nEducational content only—not medical advice.\n#psychology #brain #3danimation #tinymind #shorts",
+      "yt_tags": "shower thoughts, incubation effect, default mode network, psychology facts, 3d animation, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • -14.0 LUFS • 20.34 MB • Living 3D v3 • QA & Dry-Run PASS"
+    },
+    {
+      "id": "ep02_v3",
+      "code": "EP02 Living 3D v3",
+      "format": "Shorts (47,5 dtk)",
+      "status": "SIAP REVIEW ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/16UxtG8epmjsk99pBK-puCpqY1wDEKQ_F",
+      "yt_title": "Why Do You Suddenly Feel Motivated at 2 AM? 🌙🧠 #shorts",
+      "yt_desc": "Ever lie wide awake at 2 AM feeling ready to run 5 miles, learn piano, and rebuild your whole life—only to hit snooze at 7 AM?\n\n1. Temporal Discounting (Green & Myerson, 2004, DOI: 10.1037/0033-2909.130.5.769)\n2. Mind After Midnight Hypothesis (Tubbs et al., 2022, DOI: 10.3389/fnetp.2021.830338)\n\nEducational content only—not medical advice.\n#psychology #motivation #2am #3danimation #tinymind #shorts",
+      "yt_tags": "2am motivation, temporal discounting, mind after midnight, psychology facts, procrastination, 3d animation, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • -14.0 LUFS • 21.44 MB • Living 3D v3 • QA & Dry-Run PASS"
+    },
+    {
+      "id": "lf01",
+      "code": "LONG-FORM #01",
+      "format": "Long-Form 16:9 (8–9 mnt)",
+      "status": "SEDANG PRODUKSI (35%)",
+      "status_type": "active",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "5 Sneaky Brain Traps That Secretly Control Your Day (3D Explained)",
+      "yt_desc": "5 peer-reviewed brain traps explained in 3D animation: 2 AM Motivation Illusion, Zeigarnik Loop, Shower Effect (DMN), Spotlight Effect, and Planning Fallacy—with practical 2-minute resets.",
+      "yt_tags": "brain traps, psychology explained, 3d animation explainer, 2am motivation, zeigarnik effect, shower effect, spotlight effect, planning fallacy, tinymind",
+      "spec": "1920×1080 • 8–9 menit • Mid-roll Ads Ready • Mesin utama 4.000–8.000 Watch Hours"
+    },
+    {
+      "id": "ep03_v3",
+      "code": "EP03 Living 3D v3",
+      "format": "Shorts (~45 dtk)",
+      "status": "ANTRI BERIKUTNYA",
+      "status_type": "warning",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "The Zeigarnik Effect: Why Unfinished Tasks Haunt Your Brain 🧠 #shorts",
+      "yt_desc": "Why can you forget a finished task in 5 minutes, while one tiny unfinished chore keeps looping in your head all night? That is the Zeigarnik Effect.\n\n#psychology #productivity #brain #3danimation #tinymind #shorts",
+      "yt_tags": "zeigarnik effect, unfinished tasks, psychology facts, focus tips, 3d animation, tinymind, shorts",
+      "spec": "Audio & DOI siap • Upgrade ke Living 3D v3 setelah Long-Form #01"
+    }
+  ]
+}
