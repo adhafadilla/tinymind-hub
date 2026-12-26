@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-26T17:00:19Z",
+  "updated_at": "2026-12-26T19:14:02Z",
   "channel_handle": "@TinyMindHQ",
   "mode_label": "Mode Hemat Kredit \u2022 7 Hari Aktif",
   "active_banner": {
     "status": "Selesai & Siap Review (QA 100% PASS)",
     "status_type": "success",
-    "title": "Long-Form #01 (9m 32d, 16:9) \u2014 Siap Review di Drive!",
-    "subtitle": "5 Sneaky Brain Traps \u2022 1920\u00d71080 Living 3D v3 \u2022 224,5 MB \u2022 Mid-roll Ads Ready",
-    "progress_label": "EP01 v3 + EP02 v3 + Long-Form #01 selesai & siap review",
+    "title": "EP03 Zeigarnik Living 3D v3 \u2014 Siap Review di Drive!",
+    "subtitle": "4 dari 5 Video Mingguan Selesai (EP01, EP02, EP03 + Long-Form #01)",
+    "progress_label": "Semua QA & Dry-Run PASS \u2022 Siap upload terjadwal",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 3,
+    "ready_count": 4,
     "goal_count": 5
   },
   "agents": [
@@ -102,13 +102,13 @@
       "id": "ep03_v3",
       "code": "EP03 Living 3D v3",
       "format": "Shorts (~45 dtk)",
-      "status": "ANTRI BERIKUTNYA",
-      "status_type": "warning",
-      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
-      "yt_title": "The Zeigarnik Effect: Why Unfinished Tasks Haunt Your Brain \ud83e\udde0 #shorts",
-      "yt_desc": "Why can you forget a finished task in 5 minutes, while one tiny unfinished chore keeps looping in your head all night? That is the Zeigarnik Effect.\n\n#psychology #productivity #brain #3danimation #tinymind #shorts",
-      "yt_tags": "zeigarnik effect, unfinished tasks, psychology facts, focus tips, 3d animation, tinymind, shorts",
-      "spec": "Audio & DOI siap \u2022 Upgrade ke Living 3D v3 setelah Long-Form #01"
+      "status": "SIAP REVIEW \u2713",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1E7567gd_IunGFXztHTXgFAgbcnBRdlD2",
+      "yt_title": "Why Unfinished Tasks Haunt Your Brain (Zeigarnik Effect) #shorts",
+      "yt_desc": "Why does ONE unfinished email haunt your brain all night\u2014while ten finished ones vanish?\n\nYou've probably heard of the Zeigarnik Effect: Bluma Zeigarnik's famous 1927 study (inspired by waiters tracking unpaid tabs) reported that interrupted tasks stick in memory better than completed ones.\n\nHere's the science twist most videos skip: modern replications\u2014including a 2025 meta-analysis\u2014found the memory advantage is NOT universal. What holds up much better is the nagging pull to resume interrupted tasks (the Ovsiankina Effect) and how vague, unfinished goals keep intruding on your focus.\n\nThe practical fix? Write one concrete line\u2014like \"Tomorrow at 9:00 AM, reply to Alex.\" Research by Masicampo and Baumeister (2011) found that making a specific, earnest plan lets your mind quiet those intrusive thoughts and free up cognitive bandwidth\u2014without finishing the task yet.\n\nSources:\n\u2022 Zeigarnik, B. (1927). \"Das Behalten erledigter und unerledigter Handlungen.\" Psychologische Forschung, 9(1), 1\u201385. doi:10.1007/BF02409755\n\u2022 Ovsiankina, M. (1928). \"Die Wiederaufnahme unterbrochener Handlungen.\" Psychologische Forschung, 11, 302\u2013379. doi:10.1007/BF00410261\n\u2022 Masicampo, E. J., & Baumeister, R. F. (2011). \"Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals.\" Journal of Personality and Social Psychology, 101(4), 667\u2013683. doi:10.1037/a0024192\n\u2022 Ghibellini, R., & Meier, B. (2025). \"Interruption, recall and resumption: A meta-analysis of the Zeigarnik and Ovsiankina effects.\" Humanities and Social Sciences Communications, 12, 962. doi:10.1057/s41599-025-05000-w\n\u2022 Wendsche, J., Weigelt, O., & Syrek, C. J. (2026). \"Unfinished work tasks and work-related thoughts during off-job time.\" Anxiety, Stress, & Coping, 39(4), 385\u2013407. doi:10.1080/10615806.2026.2616302\n\nEducational curiosity only\u2014not medical, therapy, or diagnostic advice.\n\nWhat's the worst \"open tab\" living in your brain right now? Drop it below!\n\n#psychology #zeigarnikeffect #productivity #brainscience #focus #science #3danimation #tinymind #shorts",
+      "yt_tags": "zeigarnik effect, unfinished tasks psychology, why unfinished tasks haunt you, ovsiankina effect, psychology facts, productivity science, how the brain works, focus tips, cognitive psychology, 3d animation, animated explainer, tinymind, youtube shorts",
+      "spec": "1080\u00d71920 \u2022 30fps \u2022 45.9 dtk \u2022 20.5 MB \u2022 -14.0 LUFS \u2022 QA & Dry-Run PASS"
     }
   ]
 }
