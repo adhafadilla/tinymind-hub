@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T12:58:00Z",
+  "updated_at": "2026-12-27T13:01:00Z",
   "channel_handle": "@TinyMindHQ",
   "mode_label": "Mode Hemat Kredit • 7 Hari Aktif • Opsi A (3S+2LF)",
   "active_banner": {
-    "status": "MINGGU 2: 3/5 VIDEO SELESAI (LF02 TERJADWAL + EP05/EP06 PASS!) ✓",
+    "status": "7 VIDEO TERJADWAL DI @TINYMINDHQ ✓",
     "status_type": "success",
-    "title": "LF02 Terjadwal di @TinyMindHQ • EP06 (66-Day Myth, 31,8 dtk) Siap Review!",
-    "subtitle": "EP06 lulus QA 100% (-13,9 LUFS, 12,4 MB, 31 SRT cues) & sudah di Google Drive",
-    "progress_label": "Minggu 2 (Opsi A): 3/5 Video Selesai (60%) — LF02 Terjadwal, EP05 & EP06 Siap Review",
+    "title": "EP05 (Fresh Start) Berhasil Terjadwal! Tinggal Review EP06",
+    "subtitle": "EP01–EP05 + LF01 + LF02 sudah terjadwal otomatis • EP06 (66-Day Curve) menunggu review Anda",
+    "progress_label": "Minggu 2 (Opsi A): 3/5 Video Selesai — LF02 & EP05 Terjadwal, EP06 Siap Review",
     "progress_pct": 60
   },
   "weekly_target": {
@@ -147,7 +147,7 @@
       "id": "ep05_v3",
       "code": "EP05 Living 3D v3 (A/B 31d)",
       "format": "Shorts (31,5 dtk • Loop)",
-      "status": "SIAP REVIEW ✓",
+      "status": "TERJADWAL ✓",
       "status_type": "success",
       "drive_url": "https://drive.google.com/drive/folders/1wkXWkbFysEhRyr4XPMsqRQWHjFXRbySu",
       "yt_title": "Why January 1st Tricks Your Brain (Fresh Start Effect) #shorts",
