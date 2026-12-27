@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-27T10:06:00Z",
+  "updated_at": "2026-12-27T10:37:00Z",
   "channel_handle": "@TinyMindHQ",
   "mode_label": "Mode Hemat Kredit • 7 Hari Aktif • Opsi A (3S+2LF)",
   "active_banner": {
-    "status": "MINGGU 2 DIMULAI — LONG-FORM #02 SELESAI ✓",
+    "status": "MINGGU 2: 2/5 VIDEO SELESAI (LF02 + EP05 PASS!) ✓",
     "status_type": "success",
-    "title": "Long-Form #02 (2027 Brain Resets) 10m 27d Lulus QA 100%!",
-    "subtitle": "1920×1080 • 30fps • 541 MB • -14.0 LUFS • 260 SRT Cues • 5 DOI Terverifikasi",
-    "progress_label": "Minggu 2 (Opsi A): 1/5 Video Selesai (20%) — Siap Review & Upload Drive",
-    "progress_pct": 20
+    "title": "EP05 Fresh Start (31,5 dtk) + LF02 2027 Resets (10m 27d) Siap di Drive!",
+    "subtitle": "Keduanya lulus QA 100%, -14 LUFS, & Dry-Run • Menunggu review Anda sebelum dijadwalkan",
+    "progress_label": "Minggu 2 (Opsi A): 2/5 Video Selesai (40%) — LF02 & EP05 Siap Review",
+    "progress_pct": 40
   },
   "weekly_target": {
-    "ready_count": 6,
+    "ready_count": 7,
     "goal_count": 10
   },
   "agents": [
@@ -137,11 +137,23 @@
       "format": "Long-Form 16:9 (10m 27d)",
       "status": "SIAP REVIEW ✓",
       "status_type": "success",
-      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "drive_url": "https://drive.google.com/drive/folders/1GHVOmE9pR9_CPPTHBzndOMH-tkqgsgPY",
       "yt_title": "Why Most New Year's Resolutions Fail (5 Science-Backed Brain Resets for 2027)",
       "yt_desc": "Why do most New Year's resolutions fade by mid-February—even when you start January 1st feeling unstoppable?\n\nIn this 3D animated psychology deep-dive, Milo breaks down 5 peer-reviewed brain resets for 2027 so you can build habits that actually stick past January—without relying on exhausting willpower.\n\nChapters:\n0:00 Why January Motivation Fades So Fast\n0:58 Reset 1: Ride the Fresh Start Effect (Without Crashing)\n2:36 Reset 2: Switch From 'Stop' Goals to 'Start' Goals\n4:21 Reset 3: Ditch the 21-Day Myth for the 66-Day Curve\n6:07 Reset 4: Use 'If-Then' Triggers Instead of Vague Wishes\n7:44 Reset 5: Redesign Your Room Instead of Fighting Willpower\n9:17 Your 5-Minute 2027 Brain Reset Blueprint\n\nPeer-Reviewed Sources:\n• Dai, H., Milkman, K. L., & Riis, J. (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science, 60(10), 2563–2582. DOI: 10.1287/mnsc.2014.1901\n• Oscarsson, M., Carlbring, P., Andersson, G., & Rozental, A. (2020). A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals. PLOS ONE, 15(12), e0234097. DOI: 10.1371/journal.pone.0234097\n• Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998–1009. DOI: 10.1002/ejsp.674\n• Gollwitzer, P. M. (1999). Implementation intentions: Strong effects of simple plans. American Psychologist, 54(7), 493–503. DOI: 10.1037/0003-066X.54.7.493\n• Duckworth, A. L., Gendler, T. S., & Gross, J. J. (2016). Situational Strategies for Self-Control. Perspectives on Psychological Science, 11(1), 35–55. DOI: 10.1177/1745691615623247\n\nWhich of these 5 resets are you trying first in 2027? Drop your If-Then plan in the comments below!\n\nEducational psychology content only—not medical, therapy, or mental-health advice.\n\n#newyearsresolutions #habits2027 #psychology #brainscience #3danimation #productivity #tinymind",
       "yt_tags": "new years resolutions 2027, why resolutions fail, 2027 habits, fresh start effect, 66 day habit rule, 21 day habit myth, implementation intentions, if then plans, psychology explained, 3d animation explainer, habit science, tinymind",
       "spec": "1920×1080 • 30fps • 10m 27d • 541 MB • -14.0 LUFS • 260 SRT Cues • QA & Dry-Run PASS"
+    },
+    {
+      "id": "ep05_v3",
+      "code": "EP05 Living 3D v3 (A/B 31d)",
+      "format": "Shorts (31,5 dtk • Loop)",
+      "status": "SIAP REVIEW ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1wkXWkbFysEhRyr4XPMsqRQWHjFXRbySu",
+      "yt_title": "Why January 1st Tricks Your Brain (Fresh Start Effect) #shorts",
+      "yt_desc": "Ever notice how flipping the calendar to January 1st suddenly makes you feel like a brand new person?\n\nWharton researchers Hengchen Dai, Katherine Milkman, and Jason Riis (2014) call this the Fresh Start Effect: temporal landmarks like New Year's Day, birthdays, and Mondays act like mental chapter breaks that separate past stumbles from your present self.\n\nThe catch? It's a launchpad, not an engine. Launch ONE tiny keystone habit instead of ten—and trigger a mini fresh start every Monday if you slip.\n\nWatch our full 10-minute 2027 Brain Reset guide via the Related Video link below!\n\nPeer-Reviewed Source:\n• Dai, H., Milkman, K. L., & Riis, J. (2014). \"The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior.\" Management Science, 60(10), 2563–2582. DOI: 10.1287/mnsc.2014.1901\n\nWhat is the ONE tiny habit you are launching for 2027? Drop it below!\n\nEducational psychology content only—not medical or mental-health advice.\n\n#freshstarteffect #newyearsresolutions #habits2027 #psychology #brainscience #3danimation #tinymind #shorts",
+      "yt_tags": "fresh start effect, new years resolutions 2027, why jan 1 feels motivating, psychology facts, habit science, 2027 habits, brain science, 3d animation, animated explainer, tinymind, youtube shorts",
+      "spec": "1080×1920 • 30fps • 31.5 dtk • 12.3 MB • -14.2 LUFS • 31 SRT Cues • QA & Dry-Run PASS"
     }
   ]
 }
