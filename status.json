@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-26T19:14:02Z",
+  "updated_at": "2026-12-27T06:01:12Z",
   "channel_handle": "@TinyMindHQ",
   "mode_label": "Mode Hemat Kredit \u2022 7 Hari Aktif",
   "active_banner": {
-    "status": "Selesai & Siap Review (QA 100% PASS)",
+    "status": "TARGET MINGGU 1 TERCAPAI (5/5 VIDEO PASS!)",
     "status_type": "success",
-    "title": "EP03 Zeigarnik Living 3D v3 \u2014 Siap Review di Drive!",
-    "subtitle": "4 dari 5 Video Mingguan Selesai (EP01, EP02, EP03 + Long-Form #01)",
-    "progress_label": "Semua QA & Dry-Run PASS \u2022 Siap upload terjadwal",
+    "title": "EP04 Living 3D v3 Selesai \u2014 4 Shorts + 1 Long-Form Siap!",
+    "subtitle": "Why Does Time Feel Faster? (41,8 dtk, 17,4 MB, -14,0 LUFS) \u2022 Semua QA & Dry-Run PASS",
+    "progress_label": "Target 5/5 Video Mingguan Selesai (100%)",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 4,
+    "ready_count": 5,
     "goal_count": 5
   },
   "agents": [
@@ -31,7 +31,7 @@
       "status": "Selesai \u2713",
       "status_type": "success",
       "credit": "Rendah",
-      "task": "Naskah 7 bab Long-Form #01 (5 Brain Traps) + 6 jurnal DOI peer-reviewed selesai ditulis."
+      "task": "Naskah & 3 DOI terverifikasi EP04 (Wittmann 2005, Friedman 2010, Janssen 2013) selesai."
     },
     {
       "id": "AG-3",
@@ -40,7 +40,7 @@
       "status": "Selesai \u2713",
       "status_type": "success",
       "credit": "Sedang",
-      "task": "EP01 & EP02 Living 3D v3 selesai; scene 16:9 Living 3D untuk Long-Form #01 sudah siap."
+      "task": "Dunia 3D EP04 (jam pasir 3D, kalender 2016\u21922026, kartu FIRST, blok rutinitas, kompas emas) selesai."
     },
     {
       "id": "AG-4",
@@ -49,7 +49,7 @@
       "status": "Selesai \u2713",
       "status_type": "success",
       "credit": "0 Kredit AI",
-      "task": "Long-Form #01 (9m 32d, 1920\u00d71080, 224,5 MB, -14 LUFS) selesai dirender lokal."
+      "task": "Render lokal EP04 (41,8 dtk, 17,4 MB, -14,0 LUFS, 37 cues SRT) selesai."
     },
     {
       "id": "AG-5",
@@ -58,7 +58,7 @@
       "status": "Selesai \u2713",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "EP01 v3, EP02 v3, & Long-Form #01 semua lulus QA, diunggah ke Google Drive & status.json diperbarui."
+      "task": "5/5 video minggu pertama (EP01\u2013EP04 + Long-Form #01) lulus QA, di Drive & auto-sync iOS Hub."
     }
   ],
   "episodes": [
@@ -109,6 +109,18 @@
       "yt_desc": "Why does ONE unfinished email haunt your brain all night\u2014while ten finished ones vanish?\n\nYou've probably heard of the Zeigarnik Effect: Bluma Zeigarnik's famous 1927 study (inspired by waiters tracking unpaid tabs) reported that interrupted tasks stick in memory better than completed ones.\n\nHere's the science twist most videos skip: modern replications\u2014including a 2025 meta-analysis\u2014found the memory advantage is NOT universal. What holds up much better is the nagging pull to resume interrupted tasks (the Ovsiankina Effect) and how vague, unfinished goals keep intruding on your focus.\n\nThe practical fix? Write one concrete line\u2014like \"Tomorrow at 9:00 AM, reply to Alex.\" Research by Masicampo and Baumeister (2011) found that making a specific, earnest plan lets your mind quiet those intrusive thoughts and free up cognitive bandwidth\u2014without finishing the task yet.\n\nSources:\n\u2022 Zeigarnik, B. (1927). \"Das Behalten erledigter und unerledigter Handlungen.\" Psychologische Forschung, 9(1), 1\u201385. doi:10.1007/BF02409755\n\u2022 Ovsiankina, M. (1928). \"Die Wiederaufnahme unterbrochener Handlungen.\" Psychologische Forschung, 11, 302\u2013379. doi:10.1007/BF00410261\n\u2022 Masicampo, E. J., & Baumeister, R. F. (2011). \"Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals.\" Journal of Personality and Social Psychology, 101(4), 667\u2013683. doi:10.1037/a0024192\n\u2022 Ghibellini, R., & Meier, B. (2025). \"Interruption, recall and resumption: A meta-analysis of the Zeigarnik and Ovsiankina effects.\" Humanities and Social Sciences Communications, 12, 962. doi:10.1057/s41599-025-05000-w\n\u2022 Wendsche, J., Weigelt, O., & Syrek, C. J. (2026). \"Unfinished work tasks and work-related thoughts during off-job time.\" Anxiety, Stress, & Coping, 39(4), 385\u2013407. doi:10.1080/10615806.2026.2616302\n\nEducational curiosity only\u2014not medical, therapy, or diagnostic advice.\n\nWhat's the worst \"open tab\" living in your brain right now? Drop it below!\n\n#psychology #zeigarnikeffect #productivity #brainscience #focus #science #3danimation #tinymind #shorts",
       "yt_tags": "zeigarnik effect, unfinished tasks psychology, why unfinished tasks haunt you, ovsiankina effect, psychology facts, productivity science, how the brain works, focus tips, cognitive psychology, 3d animation, animated explainer, tinymind, youtube shorts",
       "spec": "1080\u00d71920 \u2022 30fps \u2022 45.9 dtk \u2022 20.5 MB \u2022 -14.0 LUFS \u2022 QA & Dry-Run PASS"
+    },
+    {
+      "id": "ep04_v3",
+      "code": "EP04 Living 3D v3",
+      "format": "Shorts (41,8 dtk)",
+      "status": "SIAP REVIEW \u2713",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1LA84wiI-dikVcHJTJ0hRbtNYA4WDXKXL",
+      "yt_title": "Why Does Time Feel Faster Every Year You Get Older? \u23f3\ud83e\udde0 #shorts",
+      "yt_desc": "Remember how summer felt like forever as a kid\u2014yet now an entire year seems to vanish in a blink?\n\nPsychologists who study time perception found a surprising twist: day-to-day age differences in how fast time feels are actually quite small. The strongest effect happens when we look BACK over long stretches like years or decades.\n\nTwo key ideas researchers explore:\n1. Novelty & Routine Compression: Childhood is packed with vivid \"firsts\" that create dense memory bookmarks, while repetitive adult routines blur together in hindsight.\n2. Time Pressure: Large surveys (Friedman & Janssen, 2010) link feeling constantly rushed and under time pressure to the impression that life is speeding past.\n\nPractical reset: Break autopilot with small novel experiences\u2014take a new route, learn a new skill, or explore a new place\u2014to give your brain fresh memory landmarks.\n\nPeer-Reviewed Sources:\n\u2022 Wittmann, M., & Lehnhoff, S. (2005). \"Age effects in perception of time.\" Psychological Reports, 97(3), 921\u2013935. DOI: 10.2466/pr0.97.3.921-935\n\u2022 Friedman, W. J., & Janssen, S. M. J. (2010). \"Aging and the speed of time.\" Acta Psychologica, 134(2), 130\u2013141. DOI: 10.1016/j.actpsy.2010.01.004\n\u2022 Janssen, S. M. J., Naka, M., & Friedman, W. J. (2013). \"Why does life appear to speed up as people get older?\" Time & Society, 22(2), 274\u2013290. DOI: 10.1177/0961463X13478052\n\nWhat year flew by fastest for you? Drop it below!\n\nEducational psychology content only\u2014not medical or mental-health advice.\n\n#psychology #timeperception #memory #brainscience #3danimation #tinymind #shorts",
+      "yt_tags": "why does time feel faster, time perception psychology, why years feel shorter, holiday paradox, memory density, psychology facts, brain science, 3d animation, animated explainer, tinymind, youtube shorts",
+      "spec": "1080\u00d71920 \u2022 30fps \u2022 41.8 dtk \u2022 17.4 MB \u2022 -14.0 LUFS \u2022 QA & Dry-Run PASS"
     }
   ]
 }
