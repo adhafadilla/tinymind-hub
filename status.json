@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T06:01:12Z",
+  "updated_at": "2026-12-27T09:00:00Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Hemat Kredit \u2022 7 Hari Aktif",
+  "mode_label": "Mode Hemat Kredit • 7 Hari Aktif • AG-0 Aktif",
   "active_banner": {
-    "status": "TARGET MINGGU 1 TERCAPAI (5/5 VIDEO PASS!)",
+    "status": "EVALUASI & RISET PASAR 2027 SELESAI ✓",
     "status_type": "success",
-    "title": "EP04 Living 3D v3 Selesai \u2014 4 Shorts + 1 Long-Form Siap!",
-    "subtitle": "Why Does Time Feel Faster? (41,8 dtk, 17,4 MB, -14,0 LUFS) \u2022 Semua QA & Dry-Run PASS",
-    "progress_label": "Target 5/5 Video Mingguan Selesai (100%)",
+    "title": "AG-0 Asisten Pribadi Aktif + Strategi Gelombang Tahun Baru 2027 Siap!",
+    "subtitle": "5/5 Video Minggu 1 PASS • Siap masuk Minggu 2 (Long-Form #02: New Year 2027 Brain Resets)",
+    "progress_label": "Target Minggu 1: 5/5 Video Selesai (100%) — Menunggu Konfirmasi Opsi Minggu 2",
     "progress_pct": 100
   },
   "weekly_target": {
@@ -16,13 +16,22 @@
   },
   "agents": [
     {
-      "id": "AG-1",
-      "name": "US Market & Trend Analyst",
-      "icon": "\ud83d\udcca",
-      "status": "Selesai \u2713",
+      "id": "AG-0",
+      "name": "Owner Personal Assistant",
+      "icon": "🤝",
+      "status": "Siaga 24/7 ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "Style Bible Living 3D v3 (dari ref1.MOV), guardrail anti-strike YouTube, & strategi Long-Form 8\u201310 mnt."
+      "task": "Asisten pribadi Anda (read-only): jawab Q&A, panduan YouTube Studio, draf balasan komentar, & cek status tanpa ganggu produksi."
+    },
+    {
+      "id": "AG-1",
+      "name": "US Market & Trend Analyst",
+      "icon": "📊",
+      "status": "Selesai ✓",
+      "status_type": "success",
+      "credit": "Sangat Rendah",
+      "task": "Evaluasi Minggu 1 & riset pasar AS 27 Des 2026 (YPP 1 Feb 2027 + gelombang resolusi 2027) selesai."
     },
     {
       "id": "AG-2",
