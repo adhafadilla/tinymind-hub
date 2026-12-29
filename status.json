@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-27T13:08:30Z",
+  "updated_at": "2026-12-29T03:21:00Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Istirahat • 0 Kredit AI • 8 Video Terjadwal",
+  "mode_label": "Mode Otonom Penuh • Hemat Kredit AI • Opsi A (3S+2LF)",
   "active_banner": {
-    "status": "MODE ISTIRAHAT — 8 VIDEO TERJADWAL DI @TINYMINDHQ ✓",
+    "status": "MODE OTONOM AKTIF — 9 VIDEO TERJADWAL DI @TINYMINDHQ ✓",
     "status_type": "success",
-    "title": "EP01–EP06 + Long-Form #01 & #02 Sudah Terjadwal Penuh!",
-    "subtitle": "Semua agen produksi (AG-1–AG-5) sedang istirahat hemat kredit • Siap lanjut EP07 kapan pun Anda perintahkan",
-    "progress_label": "Total Terjadwal: 8 Video (28 Des 2026 – 3 Jan 2027) • Semua Proses Berhenti Aman",
-    "progress_pct": 100
+    "title": "EP07 (2-Min If-Then Trick, 30,5 dtk) Terjadwal Otomatis! Lanjut Long-Form #03",
+    "subtitle": "Minggu 2: 4/5 Video Selesai & Terjadwal • Sekarang membangun Long-Form #03 (12+ mnt Watch Hours)",
+    "progress_label": "Minggu 2 (Opsi A): 4/5 Video Terjadwal (80%) — Lanjut LF03",
+    "progress_pct": 80
   },
   "weekly_target": {
-    "ready_count": 8,
+    "ready_count": 9,
     "goal_count": 10
   },
   "agents": [
@@ -19,7 +19,7 @@
       "id": "AG-0",
       "name": "Owner Personal Assistant",
       "icon": "🤝",
-      "status": "Siaga 24/7 ✓",
+      "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
       "task": "Asisten pribadi Anda (read-only): jawab Q&A, panduan YouTube Studio, draf balasan komentar, & cek status tanpa ganggu produksi."
@@ -28,7 +28,7 @@
       "id": "AG-1",
       "name": "US Market & Trend Analyst",
       "icon": "📊",
-      "status": "Istirahat",
+      "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
       "task": "Evaluasi Minggu 1 & riset pasar AS 27 Des 2026 (YPP 1 Feb 2027 + gelombang resolusi 2027) selesai."
@@ -37,7 +37,7 @@
       "id": "AG-2",
       "name": "Script & Science Writer",
       "icon": "✍️",
-      "status": "Istirahat",
+      "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Rendah",
       "task": "Naskah & 3 DOI terverifikasi EP04 (Wittmann 2005, Friedman 2010, Janssen 2013) selesai."
@@ -46,7 +46,7 @@
       "id": "AG-3",
       "name": "3D Scene Designer",
       "icon": "🎨",
-      "status": "Istirahat",
+      "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sedang",
       "task": "Dunia 3D EP04 (jam pasir 3D, kalender 2016→2026, kartu FIRST, blok rutinitas, kompas emas) selesai."
@@ -55,7 +55,7 @@
       "id": "AG-4",
       "name": "Audio & Render Operator",
       "icon": "⚡",
-      "status": "Istirahat",
+      "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "0 Kredit AI",
       "task": "Render lokal EP04 (41,8 dtk, 17,4 MB, -14,0 LUFS, 37 cues SRT) selesai."
@@ -64,7 +64,7 @@
       "id": "AG-5",
       "name": "QA & Delivery Officer",
       "icon": "🛡️",
-      "status": "Istirahat",
+      "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
       "task": "5/5 video minggu pertama (EP01–EP04 + Long-Form #01) lulus QA, di Drive & auto-sync iOS Hub."
@@ -166,6 +166,18 @@
       "yt_desc": "Everyone says it takes 21 days to build a new habit—so why does day 22 still feel brutal?\n\nIn a landmark University College London (UCL) study, Phillippa Lally and colleagues (2010) tracked real people building daily habits over 12 weeks. The real median time for a new behavior to reach automaticity wasn't 21 days—it was 66 days (ranging from 18 to 254 days).\n\nThe best twist? Missing one single day did NOT meaningfully derail habit formation. Follow the Never Miss Twice rule in 2027, and judge your habit in March—not January!\n\nWatch our full 10-minute 2027 Brain Reset guide via the Related Video link below!\n\nPeer-Reviewed Source:\n• Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). \"How are habits formed: Modelling habit formation in the real world.\" European Journal of Social Psychology, 40(6), 998–1009. DOI: 10.1002/ejsp.674\n\nWhat habit are you sticking with past January in 2027? Drop it below!\n\nEducational psychology content only—not medical or mental-health advice.\n\n#habits2027 #66dayrule #21daymyth #newyearsresolutions #psychology #brainscience #3danimation #tinymind #shorts",
       "yt_tags": "21 day habit myth, 66 day habit rule, how long to build a habit, new years resolutions 2027, habit science, never miss twice, psychology facts, brain science, 3d animation, tinymind, youtube shorts",
       "spec": "1080×1920 • 30fps • 31.8 dtk • 12.4 MB • -13.9 LUFS • 31 SRT Cues • QA & Dry-Run PASS"
+    },
+    {
+      "id": "ep07_v3",
+      "code": "EP07 Living 3D v3 (A/B 30d)",
+      "format": "Shorts (30,5 dtk • Otonom)",
+      "status": "TERJADWAL ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/13twP5U3E52Rkyx0E1HukROttGoJTnk_q",
+      "yt_title": "The 2-Minute Brain Trick That Beats Procrastination #shorts",
+      "yt_desc": "Ever tell yourself 'I'll work out more this week'—and somehow never start?\n\nVague goals force your brain into a daily decision-fatigue debate. NYU psychologist Peter Gollwitzer (1999) introduced a powerful upgrade called Implementation Intentions—better known as If-Then Plans.\n\nInstead of a vague wish, wire an everyday cue straight to a 2-minute starter action: 'IF I pour my morning coffee, THEN I immediately lace up my shoes for two minutes.'\n\nWatch our full 10-minute 2027 Brain Reset guide via the Related Video link below!\n\nPeer-Reviewed Source:\n• Gollwitzer, P. M. (1999). \"Implementation intentions: Strong effects of simple plans.\" American Psychologist, 54(7), 493–503. DOI: 10.1037/0003-066X.54.7.493\n\nDrop your 2027 IF-THEN plan in the comments below!\n\nEducational psychology content only—not medical or mental-health advice.\n\n#procrastination #ifthenplans #habits2027 #psychology #brainscience #productivity #3danimation #tinymind #shorts",
+      "yt_tags": "beat procrastination, 2 minute rule, if then plans, implementation intentions, gollwitzer 1999, habits 2027, psychology facts, brain science, productivity science, 3d animation, tinymind, youtube shorts",
+      "spec": "1080×1920 • 30fps • 30.5 dtk • 12.2 MB • -14.1 LUFS • Gollwitzer 1999 DOI • QA & Upload PASS"
     }
   ]
 }
