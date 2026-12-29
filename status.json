@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T03:50:00Z",
+  "updated_at": "2026-12-29T17:17:00Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Otonom Penuh • Minggu 1 & 2 Tuntas (10/10 Video)",
+  "mode_label": "Mode Otonom Penuh • Sprint Monetisasi 30 Hari (12/12 Video)",
   "active_banner": {
-    "status": "MINGGU 1 & 2 TUNTAS 100% — 10 VIDEO TERJADWAL DI @TINYMINDHQ ✓",
+    "status": "12/12 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — PIVOT LIVING 3D v4 LIVE ✓",
     "status_type": "success",
-    "title": "Long-Form #03 (7 Psychology Loops) Terjadwal Otomatis! Stok Penuh s.d. 5 Jan 2027",
-    "subtitle": "7 Shorts Living 3D v3 + 3 Long-Form 16:9 (total 27+ menit Watch-Hours) sudah aman terjadwal!",
-    "progress_label": "Target 2 Minggu: 10/10 Video Terjadwal Otomatis (100%)",
+    "title": "EP08 (Dark Theater v4) & Long-Form #04 (8m 57d Sleep Science) Terjadwal Otomatis!",
+    "subtitle": "Thumbnail LF01 terpasang, komentar EP01–02 live, dan stok penuh terjaga hingga 7 Jan 2027 (36+ menit Watch-Hours).",
+    "progress_label": "Sprint 30 Hari: 12/12 Video (8 Shorts + 4 Long-Form) Aktif & Terjadwal",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 10,
-    "goal_count": 10
+    "ready_count": 12,
+    "goal_count": 12
   },
   "agents": [
     {
@@ -31,7 +31,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "Evaluasi Minggu 1 & riset pasar AS 27 Des 2026 (YPP 1 Feb 2027 + gelombang resolusi 2027) selesai."
+      "task": "Audit 0-views Minggu 1 + riset algoritma Des 2026 & topik High-Search AS (LF04 Always Tired 8h Sleep) selesai."
     },
     {
       "id": "AG-2",
@@ -40,7 +40,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Rendah",
-      "task": "Naskah & 3 DOI terverifikasi EP04 (Wittmann 2005, Friedman 2010, Janssen 2013) selesai."
+      "task": "Naskah ultra-hook 29 dtk EP08 (Gilovich 2000) & 7 chapter LF04 (6 DOI sleep/cognition) selesai."
     },
     {
       "id": "AG-3",
@@ -49,7 +49,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sedang",
-      "task": "Dunia 3D EP04 (jam pasir 3D, kalender 2016→2026, kartu FIRST, blok rutinitas, kompas emas) selesai."
+      "task": "Upgrade Living 3D v4: Dark Theater Spotlight Stage baru untuk EP08 (putus pola template meja) selesai."
     },
     {
       "id": "AG-4",
@@ -58,7 +58,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "0 Kredit AI",
-      "task": "Render lokal EP04 (41,8 dtk, 17,4 MB, -14,0 LUFS, 37 cues SRT) selesai."
+      "task": "Render lokal 0 kredit AI untuk EP08 (29,3 dtk) & LF04 (8m 57d, 1080p, -14 LUFS) selesai."
     },
     {
       "id": "AG-5",
@@ -67,7 +67,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "5/5 video minggu pertama (EP01–EP04 + Long-Form #01) lulus QA, di Drive & auto-sync iOS Hub."
+      "task": "QA visual 10/10, thumbnail LF01 terpasang, komentar EP01–02 live, EP08 & LF04 terjadwal di @TinyMindHQ."
     }
   ],
   "episodes": [
@@ -190,6 +190,30 @@
       "yt_desc": "Why does your brain keep pulling you back into the exact same procrastination, time-blur, and willpower traps every single week?\n\nIn this complete 3D psychology deep-dive, Milo unpacks 7 hidden psychology loops controlling your brain from morning to midnight—and gives you a simple 3-minute daily system to flip all 7 loops in your favor.\n\nChapters:\n0:00 Why Your Brain Runs on Invisible Loops\n0:41 Loop 1: The Late-Night Fantasy vs Morning Friction Loop\n1:37 Loop 2: The Open-Tab Anxiety Loop (Zeigarnik)\n2:32 Loop 3: The Autopilot Time-Blur Loop\n3:18 Loop 4: The Brute-Force Focus Loop (Shower Effect)\n4:03 Loop 5: The 'Don't Do It' Tug-of-War Loop\n4:51 Loop 6: The 21-Day Quitting Loop (66-Day Reality)\n5:41 Loop 7: The Invisible Friction & Willpower Loop\n6:30 Your 3-Minute Daily Loop-Flipping System\n\nPeer-Reviewed Sources:\n• Green, L., & Myerson, J. (2004). Psychological Bulletin, 130(5), 769–792. DOI: 10.1037/0033-2909.130.5.769\n• Tubbs, A. S., et al. (2022). Mind After Midnight Hypothesis. Frontiers in Network Physiology. DOI: 10.3389/fnetp.2021.830338\n• Masicampo, E. J., & Baumeister, R. F. (2011). JPSP, 101(4), 667–683. DOI: 10.1037/a0024192\n• Friedman, W. J., & Janssen, S. M. J. (2010). Acta Psychologica, 134(2), 130–141. DOI: 10.1016/j.actpsy.2010.01.004\n• Irving, Z. C., et al. (2022). Psychology of Aesthetics, Creativity, and the Arts. DOI: 10.1037/aca0000516\n• Oscarsson, M., et al. (2020). PLOS ONE, 15(12), e0234097. DOI: 10.1371/journal.pone.0234097\n• Lally, P., et al. (2010). European Journal of Social Psychology, 40(6), 998–1009. DOI: 10.1002/ejsp.674\n• Duckworth, A. L., Gendler, T. S., & Gross, J. J. (2016). Perspectives on Psychological Science, 11(1), 35–55. DOI: 10.1177/1745691615623247\n• Gollwitzer, P. M. (1999). American Psychologist, 54(7), 493–503. DOI: 10.1037/0003-066X.54.7.493\n\nWhich of these 7 loops hits you hardest? Drop the number (1–7) in the comments below!\n\nEducational psychology content only—not medical, therapy, or mental-health advice.\n\n#psychology #brainscience #habitloops #3danimation #productivity #cognitivebiases #tinymind",
       "yt_tags": "psychology loops, brain habits explained, why you procrastinate, 3d animation explainer, zeigarnik effect, 66 day habit rule, if then plans, time perception psychology, shower effect, habit science, tinymind, how your brain works",
       "spec": "1920×1080 • 30fps • 7m 18d • 375 MB • -14.0 LUFS • 9 Chapters • 9 DOIs • Auto-Scheduled PASS"
+    },
+    {
+      "id": "ep08_v4",
+      "code": "EP08 Living 3D v4 (Theater)",
+      "format": "Shorts (29,3 dtk • Ultra-Hook)",
+      "status": "TERJADWAL (6 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why Nobody Remembers Your Embarrassing Moments (Spotlight Effect) #shorts",
+      "yt_desc": "Still cringing at 2 AM over an awkward moment from years ago? Psychology calls this the Spotlight Effect—your brain wildly overestimates how much other people notice your mistakes.\n\nIn a famous Cornell University study (Gilovich, Medvec & Savitsky, 2000), students forced to wear an embarrassing T-shirt guessed 50% of the room noticed. In reality, barely 23% did. Everyone else is too busy worrying about their own invisible spotlight.\n\nDrop a cringe memory you're finally letting go of in the comments!\n\nScientific Source:\n• Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance. Journal of Personality and Social Psychology, 78(2), 211–222. DOI: 10.1037/0022-3514.78.2.211\n\nEducational psychology content only—not medical or mental-health advice.\n\n#psychology #spotlighteffect #overthinking #brainscience #socialanxiety #shorts #tinymind",
+      "yt_tags": "spotlight effect, psychology facts, why nobody notices your mistakes, social anxiety psychology, stop overthinking, embarrassing moments psychology, gilovich 2000, brain science, 3d animation psychology, shorts, tinymind",
+      "spec": "1080×1920 • 30fps • 29.3 dtk • 14.6 MB • -14.0 LUFS • Dark Theater v4 • Video ID: bsMttgENKSw"
+    },
+    {
+      "id": "lf04",
+      "code": "LONG-FORM #04 (SLEEP)",
+      "format": "Long-Form 16:9 (8m 57d)",
+      "status": "TERJADWAL (7 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why You're Always Tired Even After 8 Hours of Sleep (5 Hidden Brain Traps)",
+      "yt_desc": "Slept a full 8 hours and STILL feel exhausted by 2 PM? You're not lazy—your brain is getting caught in 5 hidden sleep and cognitive energy traps.\n\nIn this 3D psychology & neuroscience breakdown, Milo explains why time in bed doesn't equal restored mental energy—and gives you a simple 3-step Brain Energy Reset starting tomorrow morning.\n\nChapters:\n0:00 Why 8 Hours of Sleep Still Leaves You Exhausted\n0:53 Trap 1: Prefrontal Sleep Inertia (The 30-Minute Fog)\n2:12 Trap 2: The Adenosine Debt & Caffeine Masking Trap\n3:46 Trap 3: Social Jetlag (Your Weekend Clock Hangover)\n5:11 Trap 4: Attention Residue (The Invisible Battery Leak)\n6:28 Trap 5: Decision Fatigue & Unclosed Mental Loops\n7:42 The 3-Step Brain Energy Reset (Start Tomorrow)\n\nPeer-Reviewed Scientific Sources:\n• Sleep Inertia & Prefrontal Cortex Lag: Trotti, L. M. (2017). Waking up is the hardest thing I do all day: Sleep inertia and sleep drunkenness. Sleep Medicine Reviews, 35, 76–84. DOI: 10.1016/j.smrv.2016.08.005 (PMC5337178)\n• Neural Inertia & DMN-FPN Connectivity: Frontiers in Neuroscience (2021). DOI: 10.3389/fnins.2021.643871\n• Adenosine, Caffeine & Sleep Pressure: Reichert, C. F., Deboer, T., & Landolt, H.-P. (2022). Adenosine, caffeine, and sleep-wake regulation. Journal of Sleep Research, 31(4), e13597. (PMC9541543)\n• Social Jetlag: Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1-2), 497–509. DOI: 10.1080/07420520500545979\n• Attention Residue: Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. Organizational Behavior and Human Decision Processes, 109(2), 168–181. DOI: 10.1016/j.obhdp.2009.04.002\n• Decision Fatigue: Pignatiello, G. A., Martin, R. J., & Hickman, R. L. (2020). Decision fatigue: A conceptual analysis. Journal of Health Psychology, 25(1), 123–135. (PMC6119549) & Frontiers in Cognition (2025), DOI: 10.3389/fcogn.2025.1719312\n\nEducational psychology content only—not medical or clinical sleep advice.\n\n#sleep #alwaystired #psychology #neuroscience #brainhealth #productivity #3danimation #tinymind",
+      "yt_tags": "why am i always tired, always tired even after 8 hours of sleep, sleep inertia explained, adenosine caffeine crash, social jetlag, attention residue, decision fatigue, brain science, 3d psychology animation, tinymind",
+      "spec": "1920×1080 • 30fps • 8m 57d • 482 MB • -14.0 LUFS • 7 Chapters • 6 DOIs • Video ID: wPC3_23of9s"
     }
   ]
 }
