@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T00:48:00Z",
+  "updated_at": "2026-12-30T12:27:00Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Otonom Penuh 100% Cloud • Sprint 30 Hari (14/14 Video)",
+  "mode_label": "Mode Otonom Penuh 100% Cloud • Sprint 30 Hari (16/16 Video)",
   "active_banner": {
-    "status": "14/14 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 10 JAN 2027 ✓",
+    "status": "16/16 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 13 JAN 2027 ✓",
     "status_type": "success",
-    "title": "EP09 (Neon Brain Drain v4) & Long-Form #05 (5 Dopamine Loops 2027) Terjadwal Otomatis!",
-    "subtitle": "9 Shorts Living 3D + 5 Long-Form 16:9 (total 43+ menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud.",
-    "progress_label": "Sprint 30 Hari: 14/14 Video (3 Public + 11 Terjadwal) di @TinyMindHQ",
+    "title": "EP10 (Golden Library v4) & Long-Form #06 (8m 23d Overthinking) Terjadwal Otomatis!",
+    "subtitle": "10 Shorts Living 3D + 6 Long-Form 16:9 (total 52+ menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud.",
+    "progress_label": "Sprint 30 Hari: 16/16 Video (3 Public + 13 Terjadwal) di @TinyMindHQ",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 14,
-    "goal_count": 14
+    "ready_count": 16,
+    "goal_count": 16
   },
   "agents": [
     {
@@ -31,7 +31,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "Audit live 30 Des (EP01, EP02, LF01 public) + riset DOI EP09 (Ward 2017) & LF05 (Berridge, Schultz, Mark) selesai."
+      "task": "Riset DOI Minggu 4 tuntas: Baker-Baker Paradox (McWeeny 1987, Cohen 1990) & Overthinking at Night (Tubbs, Wegner, Nolen-Hoeksema, Scullin, Masicampo)."
     },
     {
       "id": "AG-2",
@@ -40,7 +40,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Rendah",
-      "task": "Naskah 32 dtk EP09 (Brain Drain) & 7 chapter LF05 (5 Dopamine Loops 2027) selesai."
+      "task": "Naskah 35 dtk EP10 & 7 chapter mid-roll LF06 (8m 23d, 205 cues) selesai."
     },
     {
       "id": "AG-3",
@@ -49,7 +49,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sedang",
-      "task": "Set 3D unik baru EP09 (Neon Smartphone Cyber Tunnel & Brain Battery Meter) selesai."
+      "task": "Set 3D unik baru EP10 (Golden Memory Library Vault + Name-Tag & Baker Web) selesai."
     },
     {
       "id": "AG-4",
@@ -58,7 +58,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "0 Kredit AI",
-      "task": "Render 100% cloud CPU (0 kredit AI) untuk EP09 (32,0 dtk) & LF05 (7m 13d, 1080p, -14 LUFS) selesai."
+      "task": "Render 100% cloud CPU (0 kredit AI) untuk EP10 (35,5 dtk) & LF06 (8m 23d, 1080p, -14 LUFS) selesai."
     },
     {
       "id": "AG-5",
@@ -67,7 +67,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "QA visual 10/10, upload Drive, & auto-schedule EP09 (La9VSzFXP6A) + LF05 (bPEG_sxFiCs) di @TinyMindHQ tuntas."
+      "task": "QA visual 10/10, upload Drive, & auto-schedule EP10 (pEUNKn30bE0) + LF06 (dyIycxlf23c) di @TinyMindHQ tuntas."
     }
   ],
   "episodes": [
@@ -238,6 +238,30 @@
       "yt_desc": "Sit down to focus—and somehow end up 20 videos deep without even enjoying it? Your willpower isn't broken: your brain is caught in 5 neuroscience-backed dopamine & distraction loops.\n\nIn this 3D psychology deep-dive, Milo explains why modern feeds hijack wanting vs. liking, reward prediction error, and working memory—and gives you a simple 3-step Attention Rewire for 2027.\n\nChapters:\n0:00 Why Focus Feels Impossible (It's Not Lack of Willpower)\n0:43 Loop 1: The 'Wanting vs Liking' Trap (Dopamine Myth)\n1:48 Loop 2: The Slot-Machine Feed (Reward Prediction Error)\n2:57 Loop 3: The 25-Minute Interruption & Stress Loop\n4:02 Loop 4: The Silent Smartphone Brain Drain Loop\n5:07 Loop 5: The Frictionless Distraction vs High-Friction Goal Loop\n6:04 Your 3-Step Attention Rewire Protocol for 2027\n\nPeer-Reviewed Scientific Sources:\n• Wanting vs Liking (Incentive Salience): Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670–679. (PMC5171207)\n• Reward Prediction Error: Schultz, W. (2016). Dopamine reward prediction error coding. Dialogues in Clinical Neuroscience, 18(1), 23–32. DOI: 10.31887/DCNS.2016.18.1/wschultz & Nature Reviews Neuroscience, 17(3), 183–195. DOI: 10.1038/nrn.2015.26\n• Interruption Recovery & Stress Cost: Mark, G., Gonzalez, V. M., & Harris, J. (2005) & Mark, G., Gudith, D., & Klocke, U. (2008). The Cost of Interrupted Work: More Speed and Stress. ACM CHI.\n• Smartphone Brain Drain: Ward, A. F., Duke, K., Gneezy, A., & Bos, M. W. (2017). Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity. JACR, 2(2), 140–154. DOI: 10.1086/691462 (Meta-Analysis: PMC10525686)\n• Situational Self-Control & If-Then Plans: Duckworth, A. L., Gendler, T. S., & Gross, J. J. (2016). Perspectives on Psychological Science, 11(1), 35–55. DOI: 10.1177/1745691615623247 & Gollwitzer, P. M. (1999). American Psychologist, 54(7), 493–503. DOI: 10.1037/0003-066X.54.7.493\n\nEducational psychology content only—not medical or clinical advice.\n\n#dopamine #focus #distraction #neuroscience #psychology #productivity #habits2027 #3danimation #tinymind",
       "yt_tags": "dopamine loops, why your brain craves distraction, dopamine detox science, wanting vs liking dopamine, reward prediction error, how to focus in 2027, smartphone brain drain, deep work neuroscience, 3d psychology animation, tinymind",
       "spec": "1920×1080 • 30fps • 7m 13d • 389 MB • -14.0 LUFS • 7 Chapters • 6 DOIs • Video ID: bPEG_sxFiCs"
+    },
+    {
+      "id": "ep10_v4",
+      "code": "EP10 Living 3D v4 (Library)",
+      "format": "Shorts (35,5 dtk • Ultra-Hook)",
+      "status": "TERJADWAL (11 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why You Forget People's Names in 3 Seconds (Baker-Baker Paradox) #shorts",
+      "yt_desc": "Shake someone's hand, hear their name—and 3 seconds later it vanishes completely? Your memory isn't broken: psychologists call this the Baker-Baker Paradox.\n\nIn a classic study (McWeeny, Young, Hay & Ellis, 1987; expanded by Cohen, 1990), participants remembered a stranger's job ('a baker') far better than the exact same word as a surname ('Mr. Baker'). Why? A profession connects to a huge associative web (bread, ovens, warm smells), while a bare name hangs by one thin thread like a random password.\n\nThe 3-second fix: repeat their name aloud once and link it to one vivid detail!\n\nScientific Sources:\n• McWeeny, K. H., Young, A. W., Hay, D. C., & Ellis, A. W. (1987). Putting names to faces. British Journal of Psychology, 78(2), 143–149.\n• Cohen, G. (1990). Why is it difficult to put names to faces? British Journal of Psychology, 81(3), 287–297.\n\nEducational psychology content only—not medical advice.\n\n#memory #bakerparadox #psychology #brainscience #socialskills #3danimation #tinymind #shorts",
+      "yt_tags": "why you forget names, baker baker paradox, how to remember names, memory psychology, psychology facts, brain science, social skills psychology, 3d animation psychology, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • 35.5 dtk • 15.1 MB • -14.0 LUFS • Golden Library v4 • Video ID: pEUNKn30bE0"
+    },
+    {
+      "id": "lf06",
+      "code": "LONG-FORM #06 (NIGHT)",
+      "format": "Long-Form 16:9 (8m 23d • Mid-Roll)",
+      "status": "TERJADWAL (13 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why You Overthink Everything at Night (5 Science-Backed Brain Switches)",
+      "yt_desc": "Exhausted all day—then the second your head hits the pillow, your brain starts replaying every mistake from 4 years ago? You're not broken: nighttime overthinking is driven by predictable brain biology.\n\nIn this 3D psychology deep-dive, Milo breaks down why racing thoughts spike after midnight—and shares 5 peer-reviewed Brain Switches (including the famous 5-minute bedtime to-do list study) to quiet your mind tonight.\n\nChapters:\n0:00 Why Your Brain Explodes With Thoughts the Second You Hit the Pillow\n0:53 Switch 1: The 'Mind After Midnight' Shift (Why Night Feels Scarier)\n2:10 Switch 2: Stop Fighting Thoughts (The White Bear Rebound Effect)\n3:29 Switch 3: Break the Rumination Illusion (Why Replaying Feels Productive)\n4:44 Switch 4: The 5-Minute Bedtime To-Do List (Sleep Lab Discovery)\n5:57 Switch 5: Close Open Mental Loops With One Specific Plan\n7:03 Your 10-Minute Quiet-Mind Bedtime Protocol\n\nPeer-Reviewed Scientific Sources:\n• Mind After Midnight Hypothesis: Tubbs, A. S., Fernandez, F.-X., Grandner, M. A., Perlis, M. L., & Klerman, E. B. (2022). Frontiers in Network Physiology, 1, 830338. DOI: 10.3389/fnetp.2021.830338\n• Ironic Processes of Mental Control (White Bear Effect): Wegner, D. M. (1994). Psychological Review, 101(1), 34–52. DOI: 10.1037/0033-295X.101.1.34\n• Rethinking Rumination: Nolen-Hoeksema, S., Wisco, B. E., & Lyubomirsky, S. (2008). Perspectives on Psychological Science, 3(5), 400–424. DOI: 10.1111/j.1745-6924.2008.00088.x\n• Bedtime To-Do List Sleep Lab Study: Scullin, M. K., Krueger, M. L., Ballard, H. K., Pruett, N., & Bliwise, D. L. (2018). The effects of bedtime writing on difficulty falling asleep. Journal of Experimental Psychology: General, 147(1), 139–146. DOI: 10.1037/xge0000374 (PMC5758411)\n• Plan-Making Quiets Intrusive Thoughts: Masicampo, E. J., & Baumeister, R. F. (2011). Journal of Personality and Social Psychology, 101(4), 667–683. DOI: 10.1037/a0024192\n\nEducational psychology content only—not medical, therapy, or clinical insomnia advice.\n\n#overthinking #cantSleep #psychology #brainscience #anxietyrelief #rumination #3danimation #tinymind",
+      "yt_tags": "how to stop overthinking at night, why you overthink at night, racing thoughts at night psychology, cant sleep overthinking, white bear effect wegner, bedtime to do list study, mind after midnight, rumination psychology, 3d psychology animation, tinymind",
+      "spec": "1920×1080 • 30fps • 8m 23d • 436 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: dyIycxlf23c"
     }
   ]
 }
