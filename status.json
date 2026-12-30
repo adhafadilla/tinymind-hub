@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-29T17:17:00Z",
+  "updated_at": "2026-12-30T00:48:00Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Otonom Penuh • Sprint Monetisasi 30 Hari (12/12 Video)",
+  "mode_label": "Mode Otonom Penuh 100% Cloud • Sprint 30 Hari (14/14 Video)",
   "active_banner": {
-    "status": "12/12 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — PIVOT LIVING 3D v4 LIVE ✓",
+    "status": "14/14 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 10 JAN 2027 ✓",
     "status_type": "success",
-    "title": "EP08 (Dark Theater v4) & Long-Form #04 (8m 57d Sleep Science) Terjadwal Otomatis!",
-    "subtitle": "Thumbnail LF01 terpasang, komentar EP01–02 live, dan stok penuh terjaga hingga 7 Jan 2027 (36+ menit Watch-Hours).",
-    "progress_label": "Sprint 30 Hari: 12/12 Video (8 Shorts + 4 Long-Form) Aktif & Terjadwal",
+    "title": "EP09 (Neon Brain Drain v4) & Long-Form #05 (5 Dopamine Loops 2027) Terjadwal Otomatis!",
+    "subtitle": "9 Shorts Living 3D + 5 Long-Form 16:9 (total 43+ menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud.",
+    "progress_label": "Sprint 30 Hari: 14/14 Video (3 Public + 11 Terjadwal) di @TinyMindHQ",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 12,
-    "goal_count": 12
+    "ready_count": 14,
+    "goal_count": 14
   },
   "agents": [
     {
@@ -31,7 +31,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "Audit 0-views Minggu 1 + riset algoritma Des 2026 & topik High-Search AS (LF04 Always Tired 8h Sleep) selesai."
+      "task": "Audit live 30 Des (EP01, EP02, LF01 public) + riset DOI EP09 (Ward 2017) & LF05 (Berridge, Schultz, Mark) selesai."
     },
     {
       "id": "AG-2",
@@ -40,7 +40,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Rendah",
-      "task": "Naskah ultra-hook 29 dtk EP08 (Gilovich 2000) & 7 chapter LF04 (6 DOI sleep/cognition) selesai."
+      "task": "Naskah 32 dtk EP09 (Brain Drain) & 7 chapter LF05 (5 Dopamine Loops 2027) selesai."
     },
     {
       "id": "AG-3",
@@ -49,7 +49,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sedang",
-      "task": "Upgrade Living 3D v4: Dark Theater Spotlight Stage baru untuk EP08 (putus pola template meja) selesai."
+      "task": "Set 3D unik baru EP09 (Neon Smartphone Cyber Tunnel & Brain Battery Meter) selesai."
     },
     {
       "id": "AG-4",
@@ -58,7 +58,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "0 Kredit AI",
-      "task": "Render lokal 0 kredit AI untuk EP08 (29,3 dtk) & LF04 (8m 57d, 1080p, -14 LUFS) selesai."
+      "task": "Render 100% cloud CPU (0 kredit AI) untuk EP09 (32,0 dtk) & LF05 (7m 13d, 1080p, -14 LUFS) selesai."
     },
     {
       "id": "AG-5",
@@ -67,7 +67,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "QA visual 10/10, thumbnail LF01 terpasang, komentar EP01–02 live, EP08 & LF04 terjadwal di @TinyMindHQ."
+      "task": "QA visual 10/10, upload Drive, & auto-schedule EP09 (La9VSzFXP6A) + LF05 (bPEG_sxFiCs) di @TinyMindHQ tuntas."
     }
   ],
   "episodes": [
@@ -214,6 +214,30 @@
       "yt_desc": "Slept a full 8 hours and STILL feel exhausted by 2 PM? You're not lazy—your brain is getting caught in 5 hidden sleep and cognitive energy traps.\n\nIn this 3D psychology & neuroscience breakdown, Milo explains why time in bed doesn't equal restored mental energy—and gives you a simple 3-step Brain Energy Reset starting tomorrow morning.\n\nChapters:\n0:00 Why 8 Hours of Sleep Still Leaves You Exhausted\n0:53 Trap 1: Prefrontal Sleep Inertia (The 30-Minute Fog)\n2:12 Trap 2: The Adenosine Debt & Caffeine Masking Trap\n3:46 Trap 3: Social Jetlag (Your Weekend Clock Hangover)\n5:11 Trap 4: Attention Residue (The Invisible Battery Leak)\n6:28 Trap 5: Decision Fatigue & Unclosed Mental Loops\n7:42 The 3-Step Brain Energy Reset (Start Tomorrow)\n\nPeer-Reviewed Scientific Sources:\n• Sleep Inertia & Prefrontal Cortex Lag: Trotti, L. M. (2017). Waking up is the hardest thing I do all day: Sleep inertia and sleep drunkenness. Sleep Medicine Reviews, 35, 76–84. DOI: 10.1016/j.smrv.2016.08.005 (PMC5337178)\n• Neural Inertia & DMN-FPN Connectivity: Frontiers in Neuroscience (2021). DOI: 10.3389/fnins.2021.643871\n• Adenosine, Caffeine & Sleep Pressure: Reichert, C. F., Deboer, T., & Landolt, H.-P. (2022). Adenosine, caffeine, and sleep-wake regulation. Journal of Sleep Research, 31(4), e13597. (PMC9541543)\n• Social Jetlag: Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1-2), 497–509. DOI: 10.1080/07420520500545979\n• Attention Residue: Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. Organizational Behavior and Human Decision Processes, 109(2), 168–181. DOI: 10.1016/j.obhdp.2009.04.002\n• Decision Fatigue: Pignatiello, G. A., Martin, R. J., & Hickman, R. L. (2020). Decision fatigue: A conceptual analysis. Journal of Health Psychology, 25(1), 123–135. (PMC6119549) & Frontiers in Cognition (2025), DOI: 10.3389/fcogn.2025.1719312\n\nEducational psychology content only—not medical or clinical sleep advice.\n\n#sleep #alwaystired #psychology #neuroscience #brainhealth #productivity #3danimation #tinymind",
       "yt_tags": "why am i always tired, always tired even after 8 hours of sleep, sleep inertia explained, adenosine caffeine crash, social jetlag, attention residue, decision fatigue, brain science, 3d psychology animation, tinymind",
       "spec": "1920×1080 • 30fps • 8m 57d • 482 MB • -14.0 LUFS • 7 Chapters • 6 DOIs • Video ID: wPC3_23of9s"
+    },
+    {
+      "id": "ep09_v4",
+      "code": "EP09 Living 3D v4 (Cyber)",
+      "format": "Shorts (32,0 dtk • Ultra-Hook)",
+      "status": "TERJADWAL (8 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why Your Phone Destroys Focus Even When Turned Off (Brain Drain) #shorts",
+      "yt_desc": "Think putting your phone face-down on silent protects your focus? In a famous University of Texas at Austin study (Ward et al., 2017), researchers tested working memory with smartphones on the desk, in a bag, or in another room.\n\nEven with screens off and zero notifications, the 'other room' group scored highest—especially among people with high smartphone dependence. Part of your working memory quietly burns cognitive energy just resisting the urge to check it, like a hidden background app.\n\nTry the 25-Minute Other-Room Rule on your next study or work block!\n\nScientific Sources:\n• Ward, A. F., Duke, K., Gneezy, A., & Bos, M. W. (2017). Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity. Journal of the Association for Consumer Research, 2(2), 140–154. DOI: 10.1086/691462\n• Meta-Analysis & Replication Context: PMC10525686 (2023)\n\nEducational psychology content only—not medical or mental-health advice.\n\n#focus #braindrain #smartphone #psychology #productivity #brainscience #3danimation #tinymind #shorts",
+      "yt_tags": "brain drain effect, phone destroys focus, smartphone psychology, how to focus better, ward 2017 smartphone study, deep work tips, productivity science, psychology facts, 3d animation psychology, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • 32.0 dtk • 13.4 MB • -14.0 LUFS • Neon Phone v4 • Video ID: La9VSzFXP6A"
+    },
+    {
+      "id": "lf05",
+      "code": "LONG-FORM #05 (DOPAMINE)",
+      "format": "Long-Form 16:9 (7m 13d)",
+      "status": "TERJADWAL (10 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why Your Brain Craves Distraction (5 Dopamine Loops Keeping You Stuck in 2027)",
+      "yt_desc": "Sit down to focus—and somehow end up 20 videos deep without even enjoying it? Your willpower isn't broken: your brain is caught in 5 neuroscience-backed dopamine & distraction loops.\n\nIn this 3D psychology deep-dive, Milo explains why modern feeds hijack wanting vs. liking, reward prediction error, and working memory—and gives you a simple 3-step Attention Rewire for 2027.\n\nChapters:\n0:00 Why Focus Feels Impossible (It's Not Lack of Willpower)\n0:43 Loop 1: The 'Wanting vs Liking' Trap (Dopamine Myth)\n1:48 Loop 2: The Slot-Machine Feed (Reward Prediction Error)\n2:57 Loop 3: The 25-Minute Interruption & Stress Loop\n4:02 Loop 4: The Silent Smartphone Brain Drain Loop\n5:07 Loop 5: The Frictionless Distraction vs High-Friction Goal Loop\n6:04 Your 3-Step Attention Rewire Protocol for 2027\n\nPeer-Reviewed Scientific Sources:\n• Wanting vs Liking (Incentive Salience): Berridge, K. C., & Robinson, T. E. (2016). Liking, wanting, and the incentive-sensitization theory of addiction. American Psychologist, 71(8), 670–679. (PMC5171207)\n• Reward Prediction Error: Schultz, W. (2016). Dopamine reward prediction error coding. Dialogues in Clinical Neuroscience, 18(1), 23–32. DOI: 10.31887/DCNS.2016.18.1/wschultz & Nature Reviews Neuroscience, 17(3), 183–195. DOI: 10.1038/nrn.2015.26\n• Interruption Recovery & Stress Cost: Mark, G., Gonzalez, V. M., & Harris, J. (2005) & Mark, G., Gudith, D., & Klocke, U. (2008). The Cost of Interrupted Work: More Speed and Stress. ACM CHI.\n• Smartphone Brain Drain: Ward, A. F., Duke, K., Gneezy, A., & Bos, M. W. (2017). Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity. JACR, 2(2), 140–154. DOI: 10.1086/691462 (Meta-Analysis: PMC10525686)\n• Situational Self-Control & If-Then Plans: Duckworth, A. L., Gendler, T. S., & Gross, J. J. (2016). Perspectives on Psychological Science, 11(1), 35–55. DOI: 10.1177/1745691615623247 & Gollwitzer, P. M. (1999). American Psychologist, 54(7), 493–503. DOI: 10.1037/0003-066X.54.7.493\n\nEducational psychology content only—not medical or clinical advice.\n\n#dopamine #focus #distraction #neuroscience #psychology #productivity #habits2027 #3danimation #tinymind",
+      "yt_tags": "dopamine loops, why your brain craves distraction, dopamine detox science, wanting vs liking dopamine, reward prediction error, how to focus in 2027, smartphone brain drain, deep work neuroscience, 3d psychology animation, tinymind",
+      "spec": "1920×1080 • 30fps • 7m 13d • 389 MB • -14.0 LUFS • 7 Chapters • 6 DOIs • Video ID: bPEG_sxFiCs"
     }
   ]
 }
