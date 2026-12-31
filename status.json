@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-30T12:27:00Z",
+  "updated_at": "2026-12-31T08:06:00Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Otonom Penuh 100% Cloud • Sprint 30 Hari (16/16 Video)",
+  "mode_label": "Mode Otonom Penuh 100% Cloud • Sprint 30 Hari (18/18 Video)",
   "active_banner": {
-    "status": "16/16 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 13 JAN 2027 ✓",
+    "status": "18/18 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — VIEWS MULAI MASUK ✓",
     "status_type": "success",
-    "title": "EP10 (Golden Library v4) & Long-Form #06 (8m 23d Overthinking) Terjadwal Otomatis!",
-    "subtitle": "10 Shorts Living 3D + 6 Long-Form 16:9 (total 52+ menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud.",
-    "progress_label": "Sprint 30 Hari: 16/16 Video (3 Public + 13 Terjadwal) di @TinyMindHQ",
+    "title": "EP11 (Doorway Portal v4) & Long-Form #07 (Feeling Behind in Life) Terjadwal Otomatis!",
+    "subtitle": "11 Shorts Living 3D + 7 Long-Form 16:9 (~60 menit Watch-Hours) aktif & terjadwal penuh s.d. 16 Jan 2027.",
+    "progress_label": "Sprint 30 Hari: 18/18 Video (4 Public + 14 Terjadwal) di @TinyMindHQ",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 16,
-    "goal_count": 16
+    "ready_count": 18,
+    "goal_count": 18
   },
   "agents": [
     {
@@ -31,7 +31,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "Riset DOI Minggu 4 tuntas: Baker-Baker Paradox (McWeeny 1987, Cohen 1990) & Overthinking at Night (Tubbs, Wegner, Nolen-Hoeksema, Scullin, Masicampo)."
+      "task": "Audit 31 Des: EP01–EP03 mulai pecah telur views! Riset DOI EP11 (Radvansky 2011) & LF07 (Festinger, Clance, Gilovich, Buehler, Neff) tuntas."
     },
     {
       "id": "AG-2",
@@ -40,7 +40,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Rendah",
-      "task": "Naskah 35 dtk EP10 & 7 chapter mid-roll LF06 (8m 23d, 205 cues) selesai."
+      "task": "Naskah 34,6 dtk EP11 (Doorway Effect) & 7 chapter LF07 (Behind in Life) selesai."
     },
     {
       "id": "AG-3",
@@ -49,7 +49,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sedang",
-      "task": "Set 3D unik baru EP10 (Golden Memory Library Vault + Name-Tag & Baker Web) selesai."
+      "task": "Set 3D unik baru EP11 (Floating Sky Walkway + Glowing Doorway Portal & Archive Folder) selesai."
     },
     {
       "id": "AG-4",
@@ -58,7 +58,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "0 Kredit AI",
-      "task": "Render 100% cloud CPU (0 kredit AI) untuk EP10 (35,5 dtk) & LF06 (8m 23d, 1080p, -14 LUFS) selesai."
+      "task": "Render 100% cloud CPU (0 kredit AI) untuk EP11 (34,6 dtk) & LF07 (7m 05d, 1080p, -14 LUFS) selesai."
     },
     {
       "id": "AG-5",
@@ -67,7 +67,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "QA visual 10/10, upload Drive, & auto-schedule EP10 (pEUNKn30bE0) + LF06 (dyIycxlf23c) di @TinyMindHQ tuntas."
+      "task": "QA visual 10/10, upload Drive, & auto-schedule EP11 (fmyB-QIJM7o) + LF07 (c28kQhFeRIg) di @TinyMindHQ tuntas."
     }
   ],
   "episodes": [
@@ -262,6 +262,30 @@
       "yt_desc": "Exhausted all day—then the second your head hits the pillow, your brain starts replaying every mistake from 4 years ago? You're not broken: nighttime overthinking is driven by predictable brain biology.\n\nIn this 3D psychology deep-dive, Milo breaks down why racing thoughts spike after midnight—and shares 5 peer-reviewed Brain Switches (including the famous 5-minute bedtime to-do list study) to quiet your mind tonight.\n\nChapters:\n0:00 Why Your Brain Explodes With Thoughts the Second You Hit the Pillow\n0:53 Switch 1: The 'Mind After Midnight' Shift (Why Night Feels Scarier)\n2:10 Switch 2: Stop Fighting Thoughts (The White Bear Rebound Effect)\n3:29 Switch 3: Break the Rumination Illusion (Why Replaying Feels Productive)\n4:44 Switch 4: The 5-Minute Bedtime To-Do List (Sleep Lab Discovery)\n5:57 Switch 5: Close Open Mental Loops With One Specific Plan\n7:03 Your 10-Minute Quiet-Mind Bedtime Protocol\n\nPeer-Reviewed Scientific Sources:\n• Mind After Midnight Hypothesis: Tubbs, A. S., Fernandez, F.-X., Grandner, M. A., Perlis, M. L., & Klerman, E. B. (2022). Frontiers in Network Physiology, 1, 830338. DOI: 10.3389/fnetp.2021.830338\n• Ironic Processes of Mental Control (White Bear Effect): Wegner, D. M. (1994). Psychological Review, 101(1), 34–52. DOI: 10.1037/0033-295X.101.1.34\n• Rethinking Rumination: Nolen-Hoeksema, S., Wisco, B. E., & Lyubomirsky, S. (2008). Perspectives on Psychological Science, 3(5), 400–424. DOI: 10.1111/j.1745-6924.2008.00088.x\n• Bedtime To-Do List Sleep Lab Study: Scullin, M. K., Krueger, M. L., Ballard, H. K., Pruett, N., & Bliwise, D. L. (2018). The effects of bedtime writing on difficulty falling asleep. Journal of Experimental Psychology: General, 147(1), 139–146. DOI: 10.1037/xge0000374 (PMC5758411)\n• Plan-Making Quiets Intrusive Thoughts: Masicampo, E. J., & Baumeister, R. F. (2011). Journal of Personality and Social Psychology, 101(4), 667–683. DOI: 10.1037/a0024192\n\nEducational psychology content only—not medical, therapy, or clinical insomnia advice.\n\n#overthinking #cantSleep #psychology #brainscience #anxietyrelief #rumination #3danimation #tinymind",
       "yt_tags": "how to stop overthinking at night, why you overthink at night, racing thoughts at night psychology, cant sleep overthinking, white bear effect wegner, bedtime to do list study, mind after midnight, rumination psychology, 3d psychology animation, tinymind",
       "spec": "1920×1080 • 30fps • 8m 23d • 436 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: dyIycxlf23c"
+    },
+    {
+      "id": "ep11_v4",
+      "code": "EP11 Living 3D v4 (Doorway)",
+      "format": "Shorts (34,6 dtk • Ultra-Hook)",
+      "status": "TERJADWAL (14 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why You Walk Into a Room and Instantly Forget Why (Doorway Effect) #shorts",
+      "yt_desc": "Ever walk into the kitchen, stare at the fridge, and have ZERO clue why you walked in there? Psychologists call this the Doorway Effect (Location Updating Effect).\n\nIn landmark studies at the University of Notre Dame (Radvansky, Krawietz & Tamplin, 2011), crossing a doorway triggered an 'Event Boundary'—causing your brain to archive the previous room as a closed chapter to clear working memory for the new space.\n\nThe instant fix: say what you need out loud as you cross the threshold!\n\nScientific Sources:\n• Radvansky, G. A., Krawietz, S. A., & Tamplin, A. K. (2011). Walking through doorways causes forgetting: Further explorations. Quarterly Journal of Experimental Psychology, 64(8), 1632–1645. DOI: 10.1080/17470218.2011.571267\n• Radvansky, G. A., & Copeland, D. E. (2006). Walking through doorways causes forgetting: Situation models and experienced space. Memory & Cognition, 34(5), 1150–1156. DOI: 10.3758/bf03193261\n\nEducational psychology content only—not medical advice.\n\n#doorwayeffect #memory #psychology #brainscience #relatable #3danimation #tinymind #shorts",
+      "yt_tags": "doorway effect, why you forget why you walked into a room, location updating effect, radvansky 2011, event boundary memory, psychology facts, brain science, 3d animation psychology, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • 34.6 dtk • 14.0 MB • -14.0 LUFS • Doorway Portal v4 • Video ID: fmyB-QIJM7o"
+    },
+    {
+      "id": "lf07",
+      "code": "LONG-FORM #07 (CONFIDENCE)",
+      "format": "Long-Form 16:9 (7m 05d)",
+      "status": "TERJADWAL (16 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why You Feel Behind in Life (5 Psychology Traps Quietly Stealing Your Confidence)",
+      "yt_desc": "Ever feel like everyone else got the secret instruction manual for life while you're running 3 years late? Psychology shows feeling 'behind' is rarely an objective fact—it's an optical illusion created by 5 hidden cognitive traps.\n\nIn this 3D psychology deep-dive, Milo breaks down why social comparison, impostor feelings, and unrealistic timelines distort your confidence—and gives you a simple 3-step Timeline Reset.\n\nChapters:\n0:00 Why You Feel Behind Even When You're Trying Your Best\n0:50 Trap 1: Upward Social Comparison (Highlight Reel vs Your Reality)\n1:55 Trap 2: The Impostor Phenomenon (Why Wins Still Feel Like Luck)\n2:56 Trap 3: The Spotlight Effect (Nobody Is Grading Your Timeline)\n3:58 Trap 4: The Planning Fallacy (Why Your 'Should Be' Timeline Was Unrealistic)\n4:57 Trap 5: The Harsh Inner Critic Myth (Why Self-Compassion Wins)\n5:51 Your 3-Step Timeline Reset (Reclaim Your Pace Today)\n\nPeer-Reviewed Scientific Sources:\n• Social Comparison Theory: Festinger, L. (1954). A Theory of Social Comparison Processes. Human Relations, 7(2), 117–140. DOI: 10.1177/001872675400700202\n• Impostor Phenomenon: Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women: Dynamics and therapeutic intervention. Psychotherapy: Theory, Research & Practice, 15(3), 241–247.\n• Spotlight Effect: Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). Journal of Personality and Social Psychology, 78(2), 211–222. DOI: 10.1037/0022-3514.78.2.211\n• Planning Fallacy: Buehler, R., Griffin, D., & Ross, M. (1994). Journal of Personality and Social Psychology, 67(3), 366–381. DOI: 10.1037/0022-3514.67.3.366\n• Self-Compassion vs Self-Criticism: Neff, K. D. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward oneself. Self and Identity, 2(2), 85–101. DOI: 10.1080/15298860309032\n\nEducational psychology content only—not medical or therapy advice.\n\n#feelingbehind #psychology #confidence #impostersyndrome #selfcompassion #mindset #3danimation #tinymind",
+      "yt_tags": "feeling behind in life, why you feel behind in life psychology, social comparison theory, imposter syndrome explained, how to stop comparing yourself, self compassion psychology, spotlight effect, confidence psychology, 3d psychology animation, tinymind",
+      "spec": "1920×1080 • 30fps • 7m 05d • 382 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: c28kQhFeRIg"
     }
   ]
 }
