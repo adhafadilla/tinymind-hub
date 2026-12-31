@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T08:06:00Z",
+  "updated_at": "2026-12-31T12:07:30Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Otonom Penuh 100% Cloud • Sprint 30 Hari (18/18 Video)",
+  "mode_label": "Mode Otonom Penuh 100% Cloud • Milestone 20/20 Video",
   "active_banner": {
-    "status": "18/18 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — VIEWS MULAI MASUK ✓",
+    "status": "MILESTONE 20/20 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 19 JAN 2027 ✓",
     "status_type": "success",
-    "title": "EP11 (Doorway Portal v4) & Long-Form #07 (Feeling Behind in Life) Terjadwal Otomatis!",
-    "subtitle": "11 Shorts Living 3D + 7 Long-Form 16:9 (~60 menit Watch-Hours) aktif & terjadwal penuh s.d. 16 Jan 2027.",
-    "progress_label": "Sprint 30 Hari: 18/18 Video (4 Public + 14 Terjadwal) di @TinyMindHQ",
+    "title": "EP12 (Sunset Café v4) & Long-Form #08 (5 Social Psychology Laws) Terjadwal Otomatis!",
+    "subtitle": "12 Shorts Living 3D + 8 Long-Form 16:9 (~68 menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud.",
+    "progress_label": "Milestone 20 Video: 20/20 Video (4 Public + 16 Terjadwal) di @TinyMindHQ",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 18,
-    "goal_count": 18
+    "ready_count": 20,
+    "goal_count": 20
   },
   "agents": [
     {
@@ -31,7 +31,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "Audit 31 Des: EP01–EP03 mulai pecah telur views! Riset DOI EP11 (Radvansky 2011) & LF07 (Festinger, Clance, Gilovich, Buehler, Neff) tuntas."
+      "task": "Verifikasi 5 DOI psikologi sosial (Jecker 1969, Aronson 1966, Chartrand 1999, Nisbett 1977, Zajonc 1968) & audit live selesai."
     },
     {
       "id": "AG-2",
@@ -40,7 +40,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Rendah",
-      "task": "Naskah 34,6 dtk EP11 (Doorway Effect) & 7 chapter LF07 (Behind in Life) selesai."
+      "task": "Naskah 36,2 dtk EP12 (Ben Franklin Effect) & 7 chapter LF08 (5 Social Psychology Laws) selesai."
     },
     {
       "id": "AG-3",
@@ -49,7 +49,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sedang",
-      "task": "Set 3D unik baru EP11 (Floating Sky Walkway + Glowing Doorway Portal & Archive Folder) selesai."
+      "task": "Set 3D unik baru EP12 (Sunset Café Patio + String Lights + Rare Book + Coffee Mug + Trust Meter) selesai."
     },
     {
       "id": "AG-4",
@@ -58,7 +58,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "0 Kredit AI",
-      "task": "Render 100% cloud CPU (0 kredit AI) untuk EP11 (34,6 dtk) & LF07 (7m 05d, 1080p, -14 LUFS) selesai."
+      "task": "Render 100% cloud CPU (0 kredit AI) untuk EP12 (36,2 dtk) & LF08 (7m 46d, 1080p, -14 LUFS) selesai."
     },
     {
       "id": "AG-5",
@@ -67,7 +67,7 @@
       "status": "Aktif (Otonom) ✓",
       "status_type": "success",
       "credit": "Sangat Rendah",
-      "task": "QA visual 10/10, upload Drive, & auto-schedule EP11 (fmyB-QIJM7o) + LF07 (c28kQhFeRIg) di @TinyMindHQ tuntas."
+      "task": "QA visual 10/10, upload Drive, & auto-schedule EP12 (CXJZ5jgs0R4) + LF08 (Wxrke_RHGEM) di @TinyMindHQ tuntas."
     }
   ],
   "episodes": [
@@ -286,6 +286,30 @@
       "yt_desc": "Ever feel like everyone else got the secret instruction manual for life while you're running 3 years late? Psychology shows feeling 'behind' is rarely an objective fact—it's an optical illusion created by 5 hidden cognitive traps.\n\nIn this 3D psychology deep-dive, Milo breaks down why social comparison, impostor feelings, and unrealistic timelines distort your confidence—and gives you a simple 3-step Timeline Reset.\n\nChapters:\n0:00 Why You Feel Behind Even When You're Trying Your Best\n0:50 Trap 1: Upward Social Comparison (Highlight Reel vs Your Reality)\n1:55 Trap 2: The Impostor Phenomenon (Why Wins Still Feel Like Luck)\n2:56 Trap 3: The Spotlight Effect (Nobody Is Grading Your Timeline)\n3:58 Trap 4: The Planning Fallacy (Why Your 'Should Be' Timeline Was Unrealistic)\n4:57 Trap 5: The Harsh Inner Critic Myth (Why Self-Compassion Wins)\n5:51 Your 3-Step Timeline Reset (Reclaim Your Pace Today)\n\nPeer-Reviewed Scientific Sources:\n• Social Comparison Theory: Festinger, L. (1954). A Theory of Social Comparison Processes. Human Relations, 7(2), 117–140. DOI: 10.1177/001872675400700202\n• Impostor Phenomenon: Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women: Dynamics and therapeutic intervention. Psychotherapy: Theory, Research & Practice, 15(3), 241–247.\n• Spotlight Effect: Gilovich, T., Medvec, V. H., & Savitsky, K. (2000). Journal of Personality and Social Psychology, 78(2), 211–222. DOI: 10.1037/0022-3514.78.2.211\n• Planning Fallacy: Buehler, R., Griffin, D., & Ross, M. (1994). Journal of Personality and Social Psychology, 67(3), 366–381. DOI: 10.1037/0022-3514.67.3.366\n• Self-Compassion vs Self-Criticism: Neff, K. D. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward oneself. Self and Identity, 2(2), 85–101. DOI: 10.1080/15298860309032\n\nEducational psychology content only—not medical or therapy advice.\n\n#feelingbehind #psychology #confidence #impostersyndrome #selfcompassion #mindset #3danimation #tinymind",
       "yt_tags": "feeling behind in life, why you feel behind in life psychology, social comparison theory, imposter syndrome explained, how to stop comparing yourself, self compassion psychology, spotlight effect, confidence psychology, 3d psychology animation, tinymind",
       "spec": "1920×1080 • 30fps • 7m 05d • 382 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: c28kQhFeRIg"
+    },
+    {
+      "id": "ep12_v4",
+      "code": "EP12 Living 3D v4 (Café)",
+      "format": "Shorts (36,2 dtk • Ultra-Hook)",
+      "status": "TERJADWAL (17 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "Why People Like You More When You Ask For a Tiny Favor (Ben Franklin Effect) #shorts",
+      "yt_desc": "Want someone who barely likes you to suddenly warm up to you? Don't do them a favor—ask THEM for a tiny one! Psychologists call this the Ben Franklin Effect.\n\nIn 1736, Benjamin Franklin won over a bitter political rival simply by asking to borrow one rare book from his library. In 1969, psychologists Jon Jecker and David Landy confirmed it in a controlled experiment: participants who did a personal favor for a researcher liked him significantly more afterward, driven by cognitive dissonance ('I help people I like—so I must like them!').\n\nTry asking a colleague for a quick book or coffee recommendation today!\n\nScientific Source:\n• Jecker, J., & Landy, D. (1969). Liking a person as a function of doing him a favour. Human Relations, 22(4), 371–378. DOI: 10.1177/001872676902200407\n\nEducational psychology content only—not clinical advice.\n\n#benfranklineffect #psychology #socialskills #charisma #cognitivedissonance #3danimation #tinymind #shorts",
+      "yt_tags": "ben franklin effect, psychology tricks to make people like you, cognitive dissonance, social psychology facts, how to be more likable, jecker and landy 1969, brain science, 3d animation psychology, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • 36.2 dtk • 13.8 MB • -14.0 LUFS • Sunset Café v4 • Video ID: CXJZ5jgs0R4"
+    },
+    {
+      "id": "lf08",
+      "code": "LONG-FORM #08 (SOCIAL)",
+      "format": "Long-Form 16:9 (7m 46d)",
+      "status": "TERJADWAL (19 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1XQxZivzN_GV2mmrSycDbKdDVynrnmCOG",
+      "yt_title": "5 Real Psychology Laws That Explain Why People Like (Or Ignore) You",
+      "yt_desc": "Why do you instantly click with some people in 5 minutes while others who seem 'perfect' feel cold and distant? Human warmth and trust follow 5 real, peer-reviewed social psychology laws.\n\nIn this 3D psychology deep-dive, Milo unpacks the Ben Franklin Effect, Pratfall Effect, Chameleon Effect, Halo Effect, and Mere Exposure Effect—and how to use all 5 ethically and naturally.\n\nChapters:\n0:00 Why Social Chemistry Follows Hidden Psychology Laws\n0:45 Law 1: The Ben Franklin Effect (Why Small Favors Build Warmth)\n2:01 Law 2: The Pratfall Effect (Why Imperfection Makes Experts Likable)\n3:14 Law 3: The Chameleon Effect (The Unconscious Glue of Rapport)\n4:23 Law 4: The Halo Effect (How One First Trait Colors Everything)\n5:39 Law 5: The Mere Exposure Effect (Why Familiarity Silently Builds Trust)\n6:41 How to Combine All 5 Laws Naturally & Ethically\n\nPeer-Reviewed Scientific Sources:\n• Ben Franklin Effect: Jecker, J., & Landy, D. (1969). Liking a person as a function of doing him a favour. Human Relations, 22(4), 371–378. DOI: 10.1177/001872676902200407\n• Pratfall Effect: Aronson, E., Willerman, B., & Floyd, J. (1966). The effect of a pratfall on increasing interpersonal attractiveness. Psychonomic Science, 4(6), 227–228.\n• Chameleon Effect: Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: The perception-behavior link and social interaction. JPSP, 76(6), 893–910. DOI: 10.1037/0022-3514.76.6.893\n• Halo Effect: Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. JPSP, 35(4), 250–256. DOI: 10.1037/0022-3514.35.4.250\n• Mere Exposure Effect: Zajonc, R. B. (1968). Attitudinal effects of mere exposure. Journal of Personality and Social Psychology Monograph Supplement, 9(2, Pt. 2), 1–27. DOI: 10.1037/h0025848\n\nEducational psychology content only—not clinical or therapy advice.\n\n#socialpsychology #charisma #psychology #humanbehavior #haloeffect #benfranklineffect #3danimation #tinymind",
+      "yt_tags": "social psychology laws, why people like you psychology, ben franklin effect, pratfall effect, chameleon effect psychology, halo effect explained, mere exposure effect, charisma science, 3d psychology animation, tinymind",
+      "spec": "1920×1080 • 30fps • 7m 46d • 418 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: Wxrke_RHGEM"
     }
   ]
 }
