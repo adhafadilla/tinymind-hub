@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-31T12:07:30Z",
+  "updated_at": "2027-01-02T03:40:24Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Otonom Penuh 100% Cloud • Milestone 20/20 Video",
+  "mode_label": "Mode Otonom Penuh 100% Cloud • Milestone 22/22 Video",
   "active_banner": {
-    "status": "MILESTONE 20/20 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 19 JAN 2027 ✓",
+    "status": "MILESTONE 22/22 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 22 JAN 2027 ✓",
     "status_type": "success",
-    "title": "EP12 (Sunset Café v4) & Long-Form #08 (5 Social Psychology Laws) Terjadwal Otomatis!",
-    "subtitle": "12 Shorts Living 3D + 8 Long-Form 16:9 (~68 menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud.",
-    "progress_label": "Milestone 20 Video: 20/20 Video (4 Public + 16 Terjadwal) di @TinyMindHQ",
+    "title": "EP13 (Emerald Gourmet v4) & Long-Form #09 (8m 35d Mid-Roll!) Terjadwal Otomatis!",
+    "subtitle": "13 Shorts Living 3D + 9 Long-Form 16:9 (~76,5 menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud. Live: 7 publik, 4 views, 1 sub.",
+    "progress_label": "Milestone 22 Video: 22/22 Video (7 Public + 15 Terjadwal) di @TinyMindHQ",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 20,
-    "goal_count": 20
+    "ready_count": 22,
+    "goal_count": 22
   },
   "agents": [
     {
@@ -123,7 +123,7 @@
       "id": "ep04_v3",
       "code": "EP04 Living 3D v3",
       "format": "Shorts (41,8 dtk)",
-      "status": "TERJADWAL ✓",
+      "status": "PUBLIC (LIVE) ✓",
       "status_type": "success",
       "drive_url": "https://drive.google.com/drive/folders/1LA84wiI-dikVcHJTJ0hRbtNYA4WDXKXL",
       "yt_title": "Why Does Time Feel Faster Every Year You Get Older? ⏳🧠 #shorts",
@@ -135,7 +135,7 @@
       "id": "lf02",
       "code": "LONG-FORM #02 (2027)",
       "format": "Long-Form 16:9 (10m 27d)",
-      "status": "TERJADWAL ✓",
+      "status": "PUBLIC (LIVE) ✓",
       "status_type": "success",
       "drive_url": "https://drive.google.com/drive/folders/1GHVOmE9pR9_CPPTHBzndOMH-tkqgsgPY",
       "yt_title": "Why Most New Year's Resolutions Fail (5 Science-Backed Brain Resets for 2027)",
@@ -147,7 +147,7 @@
       "id": "ep05_v3",
       "code": "EP05 Living 3D v3 (A/B 31d)",
       "format": "Shorts (31,5 dtk • Loop)",
-      "status": "TERJADWAL ✓",
+      "status": "PUBLIC (LIVE) ✓",
       "status_type": "success",
       "drive_url": "https://drive.google.com/drive/folders/1wkXWkbFysEhRyr4XPMsqRQWHjFXRbySu",
       "yt_title": "Why January 1st Tricks Your Brain (Fresh Start Effect) #shorts",
@@ -310,6 +310,30 @@
       "yt_desc": "Why do you instantly click with some people in 5 minutes while others who seem 'perfect' feel cold and distant? Human warmth and trust follow 5 real, peer-reviewed social psychology laws.\n\nIn this 3D psychology deep-dive, Milo unpacks the Ben Franklin Effect, Pratfall Effect, Chameleon Effect, Halo Effect, and Mere Exposure Effect—and how to use all 5 ethically and naturally.\n\nChapters:\n0:00 Why Social Chemistry Follows Hidden Psychology Laws\n0:45 Law 1: The Ben Franklin Effect (Why Small Favors Build Warmth)\n2:01 Law 2: The Pratfall Effect (Why Imperfection Makes Experts Likable)\n3:14 Law 3: The Chameleon Effect (The Unconscious Glue of Rapport)\n4:23 Law 4: The Halo Effect (How One First Trait Colors Everything)\n5:39 Law 5: The Mere Exposure Effect (Why Familiarity Silently Builds Trust)\n6:41 How to Combine All 5 Laws Naturally & Ethically\n\nPeer-Reviewed Scientific Sources:\n• Ben Franklin Effect: Jecker, J., & Landy, D. (1969). Liking a person as a function of doing him a favour. Human Relations, 22(4), 371–378. DOI: 10.1177/001872676902200407\n• Pratfall Effect: Aronson, E., Willerman, B., & Floyd, J. (1966). The effect of a pratfall on increasing interpersonal attractiveness. Psychonomic Science, 4(6), 227–228.\n• Chameleon Effect: Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: The perception-behavior link and social interaction. JPSP, 76(6), 893–910. DOI: 10.1037/0022-3514.76.6.893\n• Halo Effect: Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments. JPSP, 35(4), 250–256. DOI: 10.1037/0022-3514.35.4.250\n• Mere Exposure Effect: Zajonc, R. B. (1968). Attitudinal effects of mere exposure. Journal of Personality and Social Psychology Monograph Supplement, 9(2, Pt. 2), 1–27. DOI: 10.1037/h0025848\n\nEducational psychology content only—not clinical or therapy advice.\n\n#socialpsychology #charisma #psychology #humanbehavior #haloeffect #benfranklineffect #3danimation #tinymind",
       "yt_tags": "social psychology laws, why people like you psychology, ben franklin effect, pratfall effect, chameleon effect psychology, halo effect explained, mere exposure effect, charisma science, 3d psychology animation, tinymind",
       "spec": "1920×1080 • 30fps • 7m 46d • 418 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: Wxrke_RHGEM"
+    },
+    {
+      "id": "ep13_v4",
+      "code": "EP13 LIVING 3D v4",
+      "format": "Shorts 9:16 (39,6 dtk)",
+      "status": "TERJADWAL (20 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/142dzoIr82CLTGWCD3dap2bHtDZSQpEI3",
+      "yt_title": "Why Having Too Many Choices Freezes Your Brain (Paradox of Choice) #shorts",
+      "yt_desc": "Ever spend 40 minutes scrolling Netflix and end up watching nothing at all? Your brain isn't broken—it's trapped in the Paradox of Choice!\n\nIn a landmark 2000 experiment, psychologists Sheena Iyengar and Mark Lepper set up a gourmet jam tasting booth: 24 flavors on one day, and just 6 flavors on another. The 24-jam table attracted bigger crowds, yet only 3% bought a jar. When shoppers saw just 6 choices, 30% bought—10x higher!\n\nWhy? Every extra option forces your prefrontal cortex to calculate potential regret until mental fatigue makes walking away feel safer. Next time you're stuck, cut any big decision down to your top 3 picks first.\n\nScientific Source:\n• Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating: Can one desire too much of a good thing? Journal of Personality and Social Psychology, 79(6), 995–1006. DOI: 10.1037/0022-3514.79.6.995\n\nEducational psychology content only—not clinical advice.\n\n#paradoxofchoice #psychology #decisionfatigue #overthinking #brainscience #productivity #3danimation #tinymind #shorts",
+      "yt_tags": "paradox of choice, choice overload, jam study psychology, why cant i make decisions, decision fatigue, iyengar and lepper 2000, brain science, 3d animation psychology, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • 39,6 dtk • 18,8 MB • -14.0 LUFS • Set 3D: Emerald Gourmet Hall • Video ID: ODXvn3jVuEs"
+    },
+    {
+      "id": "lf09",
+      "code": "LONG-FORM #09 (MID-ROLL)",
+      "format": "Long-Form 16:9 (8m 35d)",
+      "status": "TERJADWAL (22 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1CXntzoBudaTsyCc6J4M3A816XsNn8uA3",
+      "yt_title": "Why You Can't Make Decisions (5 Hidden Brain Traps Paralyzing Your Life)",
+      "yt_desc": "Ever stare at a menu, Netflix screen, or big life decision until you feel exhausted and choose nothing at all? Indecision isn't a character flaw—it's 5 predictable brain traps colliding.\n\nIn this 3D psychology deep-dive, Milo unpacks the Paradox of Choice, Decision Fatigue, Maximizing vs. Satisficing, Status Quo Bias, and Omission Bias—plus a 3-step Anti-Paralysis Protocol to make faster, calmer choices in 60 seconds.\n\nChapters:\n0:00 Why Modern Choices Quietly Paralyze Your Brain\n1:03 Trap 1: Choice Overload & The Paradox of Choice\n2:21 Trap 2: Decision Fatigue (Why Your Willpower Crashes by 4 PM)\n3:38 Trap 3: Maximizing vs. Satisficing (The Perfectionist Curse)\n5:01 Trap 4: Status Quo Bias & Asymmetric Loss Aversion\n6:11 Trap 5: Anticipated Regret & Omission Bias\n7:19 Your 3-Step Anti-Paralysis Protocol for Faster Decisions\n\nPeer-Reviewed Scientific Sources:\n• Paradox of Choice: Iyengar, S. S., & Lepper, M. R. (2000). When choice is demotivating. JPSP, 79(6), 995–1006. DOI: 10.1037/0022-3514.79.6.995\n• Decision Fatigue: Danziger, S., Levav, J., & Avnaim-Pesso, L. (2011). Extraneous factors in judicial decisions. PNAS, 108(17), 6889–6892. DOI: 10.1073/pnas.1018033108\n• Maximizing vs. Satisficing: Schwartz, B., et al. (2002). Maximizing versus satisficing: Happiness is a matter of choice. JPSP, 83(5), 1178–1197. DOI: 10.1037/0022-3514.83.5.1178\n• Status Quo Bias: Samuelson, W., & Zeckhauser, R. (1988). Status quo bias in decision making. Journal of Risk and Uncertainty, 1(1), 7–59. DOI: 10.1007/BF00055564\n• Omission Bias: Ritov, I., & Baron, J. (1990). Reluctance to vaccinate: Omission bias and ambiguity. JBDM, 3(4), 263–277. DOI: 10.1002/bdm.3960030404\n\nEducational psychology content only—not clinical or therapy advice.\n\n#decisionfatigue #paradoxofchoice #overthinking #psychology #analysisparalysis #brainscience #3danimation #tinymind",
+      "yt_tags": "why you cant make decisions, decision fatigue psychology, paradox of choice, analysis paralysis, maximizing vs satisficing, status quo bias, omission bias, overthinking psychology, 3d psychology animation, tinymind",
+      "spec": "1920×1080 • 30fps • 8m 35d (Mid-Roll Eligible) • 441 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: O2ARYynA0Ow"
     }
   ]
 }
