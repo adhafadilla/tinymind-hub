@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02T06:09:09Z",
+  "updated_at": "2027-01-02T09:52:42Z",
   "channel_handle": "@TinyMindHQ",
-  "mode_label": "Mode Otonom Penuh 100% Cloud • Milestone 26/26 Video",
+  "mode_label": "Mode Otonom Penuh 100% Cloud • FULL JANUARI 28/28 VIDEO",
   "active_banner": {
-    "status": "MILESTONE 26/26 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ — STOK PENUH s.d. 28 JAN 2027 ✓",
+    "status": "FULL JANUARI 2027 LENGKAP: 28/28 VIDEO AKTIF & TERJADWAL DI @TINYMINDHQ s.d. 31 JAN 2027 ✓",
     "status_type": "success",
-    "title": "EP15 (Vault Treasury v4) & Long-Form #11 (5 Money & Life Traps) Terjadwal Otomatis!",
-    "subtitle": "15 Shorts Living 3D + 11 Long-Form 16:9 (~92,3 menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud. Live: 7 publik, 4 views, 1 sub.",
-    "progress_label": "Milestone 26 Video: 26/26 Video (7 Public + 19 Terjadwal) di @TinyMindHQ",
+    "title": "EP16 (Celestial Observatory v4) & Long-Form #12 (8m 48d Mid-Roll!) Terjadwal Otomatis!",
+    "subtitle": "16 Shorts Living 3D + 12 Long-Form 16:9 (~101 menit Watch-Hours) aktif & terjadwal 100% otomatis di cloud. Live: 7 publik, 4 views, 1 sub.",
+    "progress_label": "Kalender Penuh Januari 2027: 28/28 Video (7 Public + 21 Terjadwal) di @TinyMindHQ",
     "progress_pct": 100
   },
   "weekly_target": {
-    "ready_count": 26,
-    "goal_count": 26
+    "ready_count": 28,
+    "goal_count": 28
   },
   "agents": [
     {
@@ -382,6 +382,30 @@
       "yt_desc": "Why do smart people stay in bad commitments too long, overspend 'bonus money,' and keep putting off savings until next month? It's 5 famous behavioral economics traps quietly running your brain.\n\nIn this 3D psychology deep-dive, Milo unpacks the Sunk Cost Fallacy, Present Bias, the Anchoring Effect, Mental Accounting, and the Endowment Effect—plus a 3-step Future-First Decision Reset.\n\nChapters:\n0:00 Why Smart People Keep Repeating Costly Choices\n0:58 Trap 1: The Sunk Cost Fallacy (Paying Twice for Past Mistakes)\n2:08 Trap 2: Present Bias & Hyperbolic Discounting (Stealing From Future You)\n3:16 Trap 3: The Anchoring Effect (How Random First Numbers Hijack Your Judgment)\n4:19 Trap 4: Mental Accounting (Why 'Bonus Money' Vanishes Instantly)\n5:24 Trap 5: The Endowment Effect (Overvaluing Things Just Because You Own Them)\n6:27 Your 3-Step Future-First Decision Reset Blueprint\n\nPeer-Reviewed Scientific Sources:\n• Sunk Cost Fallacy: Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. OBHDP, 35(1), 124–140. DOI: 10.1016/0749-5978(85)90049-4\n• Present Bias: Laibson, D. (1997). Golden eggs and hyperbolic discounting. Quarterly Journal of Economics, 112(2), 443–478. DOI: 10.1162/003355397555253\n• Anchoring Effect: Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124–1131. DOI: 10.1126/science.185.4157.1124\n• Mental Accounting: Thaler, R. H. (1999). Mental accounting matters. JBDM, 12(3), 183–206. (Wiley, 1999)\n• Endowment Effect: Kahneman, D., Knetsch, J. L., & Thaler, R. H. (1990). Experimental tests of the endowment effect. JPE, 98(6), 1325–1348. DOI: 10.1086/261737\n\nEducational psychology content only—not financial or clinical advice.\n\n#behavioraleconomics #sunkcostfallacy #moneypsychology #psychology #decisionmaking #cognitivebias #3danimation #tinymind",
       "yt_tags": "behavioral economics psychology, sunk cost fallacy explained, present bias hyperbolic discounting, anchoring effect psychology, mental accounting thaler, endowment effect kahneman, money psychology traps, bad financial choices psychology, 3d psychology animation, tinymind",
       "spec": "1920×1080 • 30fps • 7m 43d • 396 MB • -14.0 LUFS • 7 Chapters • 5 Sources • Video ID: UCk5akQI434"
+    },
+    {
+      "id": "ep16_v4",
+      "code": "EP16 LIVING 3D v4",
+      "format": "Shorts 9:16 (46,6 dtk)",
+      "status": "TERJADWAL (29 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/13mkpLkn1-_ahO90cxM80JrnNj2FbOnWx",
+      "yt_title": "Why You Instantly Believe Flattery & Horoscopes About Yourself (Barnum Effect) #shorts",
+      "yt_desc": "Ever read a horoscope or personality quiz and gasp, 'Whoa, how does this know my soul?!' Your brain just fell for the Barnum Effect!\n\nIn a classic 1949 experiment, psychologist Bertram Forer gave college students a personality test, handed each person a 'custom' profile, and asked them to rate its accuracy out of 5. The class rated it an astonishing 4.26 out of 5! The twist? Every single student had received the exact same paragraph copied from a newspaper astrology column.\n\nNext time a sales pitch or personality reading feels eerily accurate, ask yourself: 'Could this describe 80% of humans?' You'll spot the illusion instantly!\n\nScientific Source:\n• Forer, B. R. (1949). The fallacy of personal validation: A classroom demonstration of gullibility. Journal of Abnormal and Social Psychology, 44(1), 118–123. DOI: 10.1037/h0059240\n\nEducational psychology content only—not clinical advice.\n\n#barnumeffect #forereffect #psychology #persuasion #horoscopes #criticalthinking #brainscience #3danimation #tinymind #shorts",
+      "yt_tags": "barnum effect, forer effect 1949, why horoscopes feel accurate, psychology of persuasion, cognitive bias explained, subjective validation, critical thinking psychology, 3d animation psychology, tinymind, shorts",
+      "spec": "1080×1920 • 30fps • 46,6 dtk • 21,5 MB • -14.0 LUFS • Set 3D: Celestial Observatory • Video ID: O-RBWFIrGYM"
+    },
+    {
+      "id": "lf12",
+      "code": "LONG-FORM #12 (MID-ROLL)",
+      "format": "Long-Form 16:9 (8m 48d)",
+      "status": "TERJADWAL (31 Jan) ✓",
+      "status_type": "success",
+      "drive_url": "https://drive.google.com/drive/folders/1-mJNReQvsCi4B_umSL0Pc3roqK7P3oGa",
+      "yt_title": "5 Psychological Tricks Ads & Manipulators Use on Your Brain Every Day (How to Spot Them)",
+      "yt_desc": "Ever walk away from a website, sales pitch, or request wondering 'How on earth did I just say yes?' Persuasion tricks don't target low intelligence—they target 5 automatic mental shortcuts inside every human brain.\n\nIn this 3D psychology deep-dive, Milo exposes the Barnum Effect, Foot-in-the-Door, Door-in-the-Face, Social Proof Conformity, and Artificial Scarcity—plus a 3-step Persuasion Defense Shield so you can spot them in real time.\n\nChapters:\n0:00 Why Smart People Still Fall for Hidden Persuasion\n1:02 Trick 1: The Barnum Effect (Fake Personalization & Flattery)\n2:18 Trick 2: Foot-in-the-Door (How One Tiny 'Yes' Unlocks a Huge Ask)\n3:37 Trick 3: Door-in-the-Face (The Extreme Anchor & Fake Compromise)\n4:54 Trick 4: Manufactured Social Proof & Group Conformity\n6:08 Trick 5: Artificial Scarcity & Countdown Urgency\n7:20 Your 3-Step Persuasion Defense Shield\n\nPeer-Reviewed Scientific Sources:\n• Barnum Effect: Forer, B. R. (1949). The fallacy of personal validation. JASP, 44(1), 118–123. DOI: 10.1037/h0059240\n• Foot-in-the-Door: Freedman, J. L., & Fraser, S. C. (1966). Compliance without pressure. JPSP, 4(2), 195–202. DOI: 10.1037/h0023552\n• Door-in-the-Face: Cialdini, R. B., et al. (1975). Reciprocal concessions procedure for inducing compliance. JPSP, 31(2), 206–215. DOI: 10.1037/h0076284\n• Social Proof & Conformity: Asch, S. E. (1956). Studies of independence and conformity. Psychological Monographs, 70(9), 1–70. DOI: 10.1037/h0093718\n• Artificial Scarcity: Worchel, S., Lee, J., & Adewole, A. (1975). Effects of supply and demand on ratings of object value. JPSP, 32(5), 906–914. DOI: 10.1037/0022-3514.32.5.906\n\nEducational psychology content only—not clinical or legal advice.\n\n#persuasion #psychology #manipulationdefense #barnumeffect #socialproof #criticalthinking #3danimation #tinymind",
+      "yt_tags": "psychology of persuasion, manipulation defense psychology, barnum effect forer 1949, foot in the door technique, door in the face cialdini, social proof conformity asch, artificial scarcity psychology, how to spot manipulation, 3d psychology animation, tinymind",
+      "spec": "1920×1080 • 30fps • 8m 48d (Mid-Roll Eligible) • 454 MB • -14.0 LUFS • 7 Chapters • 5 DOIs • Video ID: NdDGKJmhTGI"
     }
   ]
 }
